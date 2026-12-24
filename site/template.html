@@ -65,7 +65,7 @@ label{font-size:14px;color:var(--soft)}
 <label for="a-title">직무<input id="a-title" required></label><label for="a-co">회사<input id="a-co" required></label>
 <label for="a-url">공고 주소<input id="a-url" type="url" required placeholder="https://"></label><label for="a-end">마감일<input id="a-end" type="date"></label>
 <button class="go">담기</button><p id="a-msg" role="status"></p></form></section>
-<section><h2>수집 상태</h2><ul id="srcs" style="padding-left:18px;margin:0"></ul>
+<section><h2>수집 상태</h2><p id="stat"></p><details><summary>회사별로 보기</summary><ul id="srcs" style="padding-left:18px;margin:0"></ul></details>
 <details style="margin-top:16px"><summary>표시 옮기기</summary><p>관심, 지원함, 숨김 표시는 이 브라우저에만 저장됩니다. 아래 글을 복사해 다른 브라우저에 붙여 넣으면 옮겨집니다.</p>
 <textarea id="move" aria-label="저장된 표시"></textarea><button id="load">붙여 넣은 표시 불러오기</button><p id="m-msg" role="status"></p></details></section>
 </footer></div>
@@ -84,8 +84,8 @@ const ago=n=>{const t=new Date(d0);t.setDate(t.getDate()-n);return [t.getFullYea
 const isNew=j=>j.first_seen>D.started&&j.first_seen>=ago(2);
 const mark=j=>S.mark[j.id]??(j.applied?'applied':'');
 const all=()=>[...D.jobs,...S.mine].filter(j=>!j.deadline||j.deadline>=today||mark(j)==='applied');
-const TABS=[['fit','추천',j=>!j.out&&!mark(j)],['new','새 공고',j=>isNew(j)&&!mark(j)],['like','관심',j=>mark(j)==='like'],['applied','지원함',j=>mark(j)==='applied'],['out','조건 밖',j=>j.out&&!mark(j)],['hide','숨김',j=>mark(j)==='hide']];
-let tab='fit',open=null;
+const TABS=[['all','전체',j=>mark(j)!=='hide'],['fit','추천',j=>!j.out&&!mark(j)],['new','새 공고',j=>isNew(j)&&!mark(j)],['like','관심',j=>mark(j)==='like'],['applied','지원함',j=>mark(j)==='applied'],['out','조건 밖',j=>j.out&&!mark(j)],['hide','숨김',j=>mark(j)==='hide']];
+let tab='all',open=null;
 const due=j=>{if(!j.deadline)return'마감일 없음';const n=gap(j.deadline,today);return n<0?'마감됨':n===0?'<em>오늘 마감</em>':n<=7?`<em>${n}일 뒤 마감</em>`:`${esc(j.deadline)} 마감`};
 const ul=(t,a)=>a?.length?`<h3>${t}</h3><ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
 function detail(j){
@@ -102,7 +102,7 @@ const narrow=matchMedia('(max-width:860px)');
 function draw(){
  const q=$('find').value.trim().toLowerCase(),jobs=all();
  $('tabs').innerHTML=TABS.map(([k,t,f])=>`<button data-tab="${k}" aria-pressed="${k===tab}">${t} ${jobs.filter(f).length}</button>`).join('');
- const far='9999',by={score:(a,b)=>(b.score??0)-(a.score??0),deadline:(a,b)=>(a.deadline||far).localeCompare(b.deadline||far)||(b.score??0)-(a.score??0),posted:(a,b)=>(b.posted||'').localeCompare(a.posted||'')};
+ const far='9999',by={score:(a,b)=>!!a.out-!!b.out||(b.score??0)-(a.score??0),deadline:(a,b)=>(a.deadline||far).localeCompare(b.deadline||far)||(b.score??0)-(a.score??0),posted:(a,b)=>(b.posted||'').localeCompare(a.posted||'')};
  const show=jobs.filter(TABS.find(t=>t[0]===tab)[2]).filter(j=>!q||[j.title,j.company,j.location,...(j.hits||[]).flatMap(h=>[h.label,h.line]),...(j.task||[]),...(j.must||[]),...(j.nice||[])].join(' ').toLowerCase().includes(q)).sort(by[S.order]||by.score);
  if(open!==''&&!show.some(j=>j.id===open))open=narrow.matches?'':show[0]?.id??null;
  $('list').innerHTML=show.map(j=>`<li><button class="row" data-id="${esc(j.id)}" aria-expanded="${j.id===open}"><b>${j.score??'–'}</b><span><strong style="color:var(--ink)">${esc(j.title)}</strong>${esc(j.company)}${isNew(j)?' · <em>새 공고</em>':''}<span>${esc(j.career||'')}${j.career?' · ':''}${due(j)}${j.out?' · '+esc(j.out):''}</span></span></button>${narrow.matches&&j.id===open?`<div class="detail">${detail(j)}</div>`:''}</li>`).join('')||`<li class="none">${q?'찾는 말이 들어간 공고가 없습니다.':tab==='new'?'첫 수집 뒤에 새로 올라온 공고가 여기에 나옵니다.':'아직 공고가 없습니다.'}</li>`;
@@ -113,7 +113,9 @@ function draw(){
 $('when').textContent=`${D.updated.slice(0,16).replace('T',' ')} 수집`;
 $('order').value=S.order;
 $('links').innerHTML=D.links.map(l=>`<a href="${esc(safe(l.url))}" target="_blank" rel="noopener noreferrer">${esc(l.name)}</a>`).join('');
-$('srcs').innerHTML=D.sources.map(s=>`<li>${esc(s.company)}: ${s.state==='ok'?`${s.read}건 중 ${s.kept}건`:s.state==='off'?'꺼짐 (API 키 필요)':`<em>이번에 못 가져옴</em>${s.kept?`, 이전 ${s.kept}건 유지`:''}`}</li>`).join('');
+const good=D.sources.filter(s=>s.state==='ok'),bad=D.sources.filter(s=>s.state==='error'),sum=(a,k)=>a.reduce((n,s)=>n+s[k],0);
+$('stat').textContent=`채용 페이지 ${D.sources.length}곳 중 ${good.length}곳에서 공고 ${sum(good,'read').toLocaleString()}건을 읽었습니다.`;
+$('srcs').innerHTML=[...good].sort((a,b)=>b.kept-a.kept).map(s=>`<li>${esc(s.company)}: ${s.read}건 중 ${s.kept}건</li>`).join('')+bad.map(s=>`<li>${esc(s.company)}: <em>이번에 못 가져옴</em>${s.kept?`, 이전 ${s.kept}건 유지`:''}</li>`).join('')+D.sources.filter(s=>s.state==='off').map(s=>`<li>${esc(s.company)}: 꺼짐 (API 키 필요)</li>`).join('');
 $('tabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(b){tab=b.dataset.tab;open=null;draw()}};
 $('find').oninput=draw;
 $('order').onchange=e=>{S.order=e.target.value;save();draw()};

@@ -14,6 +14,17 @@ from . import score, sources
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def expand(cfg):
+    return [{"type": kind, "id": id, "company": name, "keywords": cfg.get("saramin_keywords")}
+            for kind, ids in cfg["sources"].items() for id, name in ids.items()]
+
+
+def same_job(j):
+    """같은 공고가 두 사이트에 올라왔는지 볼 때 쓰는 이름. 머리말과 회사 이름은 빼고 비교한다."""
+    title = re.sub(r"^\[[^\]]*\]", "", j["title"]).replace(j["company"], "")
+    return j["company"], re.sub(r"[\W_]", "", title).lower()
+
+
 def run_source(src, wanted):
     if src["type"] == "saramin" and not os.environ.get("SARAMIN_ACCESS_KEY"):
         return src, None, "API 키 없음"
@@ -28,8 +39,8 @@ def collect(cfg, old, now, runner=run_source):
     today = now.date().isoformat()
     before = {j["id"]: j for j in old.get("jobs", [])}
     wanted = lambda title: bool(score.role(title, cfg))
-    with ThreadPoolExecutor(6) as pool:
-        results = list(pool.map(lambda s: runner(s, wanted), cfg["sources"]))
+    with ThreadPoolExecutor(12) as pool:
+        results = list(pool.map(lambda s: runner(s, wanted), expand(cfg)))
     jobs, status = {}, []
     for src, found, error in results:
         key = f"{src['type']}:{src['id']}"
@@ -48,18 +59,24 @@ def collect(cfg, old, now, runner=run_source):
                 jobs[j["id"]] = j | {"source": key}
                 kept += 1
         state = "ok" if found is not None else "off" if error == "API 키 없음" else "error"
-        status.append({"key": key, "company": src["company"], "state": state, "error": error,
+        name = src["company"] or next((j["company"] for j in found or []), src["id"])
+        status.append({"key": key, "company": name, "state": state, "error": error,
                        "read": len(found or []), "kept": kept})
     for m in cfg["manual"]:
         raw = sources.job(**m)
         j = score.judge(raw, cfg, today)
         if j:
             jobs[j["id"]] = j | {"source": "manual"}
+    seen = {}
+    for j in list(jobs.values()):
+        first = seen.setdefault(same_job(j), j)
+        if first["source"] != j["source"]:
+            del jobs[j["id"]]
     for j in jobs.values():
         j["first_seen"] = before.get(j["id"], {}).get("first_seen", today)
         j["applied"] = j["url"] in cfg["applied"]
     return {"started": old.get("started", today), "updated": now.isoformat(timespec="minutes"), "sources": status,
-            "links": cfg["links"], "jobs": sorted(jobs.values(), key=lambda j: (-j["score"], j["id"]))}
+            "links": cfg["links"], "jobs": sorted(jobs.values(), key=lambda j: (bool(j["out"]), -j["score"], j["id"]))}
 
 
 def build(data, template):

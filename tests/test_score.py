@@ -30,13 +30,15 @@ def test_years(title, text, want):
     assert score.years(title, text) == want
 
 
-@pytest.mark.parametrize("title,ok", [
-    ("Test Automation Engineer", True), ("QA Manager (Platform)", True), ("SW Quality Engineer 모집", True),
-    ("소프트웨어 테스트 엔지니어 [경력]", True), ("[인턴] QA", False), ("물류센터 재고관리자 (ICQA)", False),
-    ("로켓프레시 QA 담당자", False), ("Backend Engineer", False), ("Machine Learning - 검색 (품질)", False),
+@pytest.mark.parametrize("title,out", [
+    ("Test Automation Engineer", ""), ("QA Manager (Platform)", ""), ("SW Quality Engineer 모집", ""), ("SW Test Engineer (IVI OS)", ""),
+    ("소프트웨어 테스트 엔지니어 [경력]", ""), ("모빌리티 보안 솔루션 QA/QC 엔지니어 [경력]", ""), ("게임 QA", ""), ("SDV Test Platform Engineer", ""),
+    ("[인턴] QA", "인턴·병역특례"), ("로켓프레시 QA 담당자", "소프트웨어 QA가 아닌 직무로 보임"), ("Quality Assurance Engineer (양산 품질 보증)", "소프트웨어 QA가 아닌 직무로 보임"),
+    ("Backend Engineer", None), ("Contest Manager", None), ("영업 담당자", None),
 ])
-def test_role(title, ok):
-    assert bool(score.role(title, CFG)) is ok
+def test_role(title, out):
+    got = score.judge(job(title=title), CFG, TODAY)
+    assert (got and got["out"]) == out
 
 
 @pytest.mark.parametrize("years,out", [([3, 7], "경력 상한이 7년"), ([10, None], "경력 10년 이상 필요"), ([8, 8], ""), ([3, 10], "")])

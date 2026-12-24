@@ -1,4 +1,5 @@
 import json
+import urllib.error
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -9,7 +10,7 @@ from tests.test_score import CFG
 
 NOW = datetime(2026, 12, 24, 9, tzinfo=ZoneInfo("Asia/Seoul"))
 SRC = {"type": "greenhouse", "id": "x", "company": "엑스"}
-ONE = CFG | {"sources": [SRC], "manual": []}
+ONE = CFG | {"sources": {"greenhouse": {"x": "엑스"}}, "manual": []}
 
 
 def raw(n, **k):
@@ -65,22 +66,67 @@ def test_greeting_respects_robots(monkeypatch):
         sources.greeting({"id": "x", "path": "/ko/apply", "company": "엑스"}, lambda t: True)
 
 
-def test_greeting(monkeypatch):
-    ld = {"@type": "JobPosting", "title": "QA 엔지니어", "description": "<p>경력 3년 이상</p>", "validThrough": "2027-01-10T00:00:00",
-          "jobLocation": {"address": {"addressRegion": "경기", "addressLocality": "성남시"}}}
-    pages = {"robots.txt": "User-agent: *\nAllow: /", "apply": '<a href="/ko/o/7"><p>QA 엔지니어</p><p>정규직</p></a><a href="/ko/o/8">영업</a>',
-             "7": f'<script type="application/ld+json">{json.dumps(ld)}</script>'}
+def page(**props):
+    return f'<script id="__NEXT_DATA__" type="application/json">{json.dumps({"props": {"pageProps": props}})}</script>'
+
+
+def query(key, data):
+    return {"queryKey": key, "state": {"data": data}}
+
+
+def serve(monkeypatch, pages):
     opened = []
 
-    def fetch(url, *a):
+    def fetch(url, *a, **k):
         opened.append(url)
-        return pages[url.rsplit("/", 1)[1]]
+        if url not in pages:
+            raise urllib.error.HTTPError(url, 404, "", {}, None)
+        return pages[url]
     monkeypatch.setattr(sources, "fetch", fetch)
     monkeypatch.setattr(sources.time, "sleep", lambda s: None)
-    got = sources.greeting({"id": "x", "path": "/ko/apply", "company": "엑스"}, lambda t: "QA" in t)
-    assert [(j["title"], j["location"], j["deadline"]) for j in got] == [
-        ("QA 엔지니어", "경기 성남시", "2027-01-10"), ("영업", "한국", "")]
-    assert not any(u.endswith("/8") for u in opened)
+    return opened
+
+
+def test_greeting_finds_list_page_and_opens_only_matching_jobs(monkeypatch):
+    base = "https://x.career.greetinghr.com"
+    spot = {"jobPositionCareer": {"careerFrom": 3, "careerTo": 10}, "jobPositionEmployment": {"employmentType": "FULL_TIME_WORKER"},
+            "workspacePlace": {"place": "경기도 성남시"}}
+    openings = [{"openingId": 7, "title": "QA 엔지니어", "dueDate": "2027-01-10T00:00:00Z", "openingJobPosition": {"openingJobPositions": [spot]}},
+                {"openingId": 8, "title": "영업"}]
+    boot = query(["publicCareer", "getCareerBootInfo"], {"pages": [{"path": "jobs"}]})
+    info = query(["publicCareer", "getCareerBaseInfo"], {"workspace": {"name": "엑스"}})
+    opened = serve(monkeypatch, {
+        base + "/": page(dehydratedState={"queries": [boot, info]}),
+        base + "/ko/jobs": page(dehydratedState={"queries": [query(["openings"], openings)]}),
+        base + "/ko/o/7": page(dehydratedState={"queries": [query(["a", "getOpening"], {"detail": "<p>경력 3년 이상</p>"})]}),
+    })
+    got = sources.greeting({"id": "x", "company": ""}, lambda t: "QA" in t)
+    assert [(j["title"], j["company"], j["location"], j["deadline"], j["years"], j["text"]) for j in got] == [
+        ("QA 엔지니어", "엑스", "경기도 성남시", "2027-01-10", [3, 10], "경력 3년 이상"), ("영업", "엑스", "한국", "", None, "")]
+    assert base + "/ko/o/8" not in opened
+
+
+def test_ninehire_skips_closed_jobs(monkeypatch):
+    base = "https://x.ninehire.site"
+    info = {"status": "in_progress", "jobPostingIsActive": True, "title": "QA", "companyName": "엑스", "addressKey": "a",
+            "employmentType": ["full_time"], "career": {"range": {"over": 3, "below": 0}}}
+    serve(monkeypatch, {
+        base + "/robots.txt": f"User-agent: *\nDisallow: /api/\nSitemap: {base}/sitemap.xml",
+        base + "/sitemap.xml": "".join(f"<loc>{base}/job_posting/{k}</loc>" for k in "abc"),
+        base + "/job_posting/a": page(recruitment=info, jobPosting={"content": "<p>본문</p>"}),
+        base + "/job_posting/b": page(recruitment=info | {"status": "closed"}, jobPosting={}),
+    })
+    got = sources.ninehire({"id": "x", "company": ""}, None)
+    assert [(j["id"], j["employment"], j["years"], j["text"]) for j in got] == [("x-a", "정규직", [3, None], "본문")]
+
+
+def test_same_job_on_two_sites_is_shown_once():
+    cfg = ONE | {"sources": {"kakao": {"k": "카카오"}, "greeting": {"m": "모빌"}}}
+
+    def runner(src, wanted):
+        title = "[공동체] 모빌 QA 엔지니어" if src["type"] == "kakao" else "QA 엔지니어"
+        return src, [raw(src["id"], id=src["id"], title=title, company="모빌")], ""
+    assert len(collect(cfg, {}, NOW, runner)["jobs"]) == 1
 
 
 def test_saramin(monkeypatch):

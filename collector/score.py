@@ -4,7 +4,7 @@ import re
 HEADS = [
     ("stop", r"이력서|합류 ?여정|합류해요|한마디|전형|절차|참고해|확인해 ?주세요|복지|혜택|benefit|about (us|the company)|소개"),
     ("nice", r"더 좋|우대|preferred|nice to have|bonus"),
-    ("must", r"자격|필요|요건|이런 분|함께하고 싶|찾고 있|requirement|qualification|who you are|you have"),
+    ("must", r"자격|필요|요건|이런 분|기다립|함께하고 싶|찾고 있|requirement|qualification|who you are|you have"),
     ("task", r"업무|이런 일|하는 일|함께 ?할 일|담당|responsib|what you|role"),
 ]
 
@@ -58,8 +58,6 @@ def closing(text, today):
 
 
 def role(title, cfg):
-    if re.search(cfg["title_exclude"], title, re.I):
-        return None
     return next((r for r in cfg["title_include"] if re.search(r["match"], title, re.I)), None)
 
 
@@ -95,8 +93,10 @@ def judge(j, cfg, today):
             fit, out = 0, f"경력 {low}년 이상 필요"
         else:
             fit = 15 if low >= 3 else 11
+    aside = next((x["reason"] for x in cfg["title_out"] if re.search(x["match"], j["title"], re.I)), "")
     if re.search(r"계약|contract|temporary|파견|단기", f"{j['title']} {j['employment']}", re.I):
         out = "계약직"
+    out = aside or out
     regular = bool(re.search(r"정규|full.?time", j["employment"], re.I))
     return {
         "id": j["id"], "title": j["title"], "company": j["company"], "url": j["url"], "location": j["location"],
