@@ -33,7 +33,8 @@ def test_years(title, text, want):
 @pytest.mark.parametrize("title,out", [
     ("Test Automation Engineer", ""), ("QA Manager (Platform)", ""), ("SW Quality Engineer 모집", ""), ("SW Test Engineer (IVI OS)", ""),
     ("소프트웨어 테스트 엔지니어 [경력]", ""), ("모빌리티 보안 솔루션 QA/QC 엔지니어 [경력]", ""), ("게임 QA", ""), ("SDV Test Platform Engineer", ""),
-    ("[인턴] QA", "인턴·병역특례"), ("로켓프레시 QA 담당자", "소프트웨어 QA가 아닌 직무로 보임"), ("Quality Assurance Engineer (양산 품질 보증)", "소프트웨어 QA가 아닌 직무로 보임"),
+    ("품질보증(SW QA) 담당자", ""), ("[레이언스] 부품품질 엔지니어", "소프트웨어 QA가 아닌 직무로 보임"),
+    ("Penetration Test Engineer (모의해킹 엔지니어)", "QA 직무가 아닌 것으로 보임"), ("[인턴] QA", "인턴·병역특례"), ("로켓프레시 QA 담당자", "소프트웨어 QA가 아닌 직무로 보임"), ("Quality Assurance Engineer (양산 품질 보증)", "소프트웨어 QA가 아닌 직무로 보임"),
     ("Backend Engineer", None), ("Contest Manager", None), ("영업 담당자", None),
 ])
 def test_role(title, out):

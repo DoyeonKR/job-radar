@@ -93,7 +93,8 @@ def judge(j, cfg, today):
             fit, out = 0, f"경력 {low}년 이상 필요"
         else:
             fit = 15 if low >= 3 else 11
-    aside = next((x["reason"] for x in cfg["title_out"] if re.search(x["match"], j["title"], re.I)), "")
+    aside = next((x["reason"] for x in cfg["title_out"] if re.search(x["match"], j["title"], re.I)
+                  and not re.search(x.get("unless", "$^"), j["title"], re.I)), "")
     if re.search(r"계약|contract|temporary|파견|단기", f"{j['title']} {j['employment']}", re.I):
         out = "계약직"
     out = aside or out

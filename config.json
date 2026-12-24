@@ -128,8 +128,7 @@
       "wizinc": "Wiz",
       "imc": "IMC",
       "sonyinteractiveentertainmentglobal": "소니 인터랙티브",
-      "seoulrobotics": "서울로보틱스",
-      "outschool": "Outschool"
+      "seoulrobotics": "서울로보틱스"
     },
     "ashby": {
       "openai": "OpenAI",
@@ -170,10 +169,8 @@
       "mobilinthire": "",
       "kakaomobility": "",
       "kakaopay": "",
-      "kurly": "",
       "finda": "",
       "konai": "",
-      "lendit": "",
       "webcashgroup": "",
       "nextsecurities": "",
       "estfamily": "",
@@ -204,15 +201,12 @@
       "thinkware": "",
       "realworld": "",
       "twinny": "",
-      "promedius": "",
       "connecteve": "",
       "medipixel": "",
       "lutronic": "",
-      "medit": "",
       "dentium": "",
       "huvitz": "",
       "skylabs": "",
-      "bredis": "",
       "ahnlabcloudmate": "",
       "xcena": "",
       "enki": "",
@@ -221,15 +215,9 @@
       "woongjinit-recruiter": "",
       "vms-solutions": "",
       "vatechnetworks": "",
-      "kcs-team": "",
       "riibotics": "",
-      "golerobotics": "",
       "autonics": "",
-      "onul-hoi": "",
-      "vinucommerce": "",
-      "vacatio": "",
       "modulabs": "",
-      "chic": "",
       "zep": "",
       "i-screammedia": "",
       "enuma": "",
@@ -244,7 +232,6 @@
       "enerzai": "",
       "deepauto-ai": "",
       "spherecorp": "",
-      "canavi-mobility": "",
       "umosone": "",
       "altiall": "",
       "gintlab": "",
@@ -252,12 +239,10 @@
       "willog": "",
       "digitalx": "",
       "bloomingbit": "",
-      "korbit": "",
       "aimed": "",
       "hyperithm": "",
       "lambda256": "",
       "gcoo": "",
-      "mondrianai": "",
       "bhsn": "",
       "hirediversity": "",
       "nice": "",
@@ -265,7 +250,6 @@
       "ezcaretech": "",
       "lina-insurance": "",
       "cjlrecruit": "",
-      "gcnub": "",
       "ket": ""
     },
     "ninehire": {
@@ -344,11 +328,12 @@
       "reason": "인턴·병역특례"
     },
     {
-      "match": "ICQA|상품|카탈로그|catalog|로켓프레시|물류센터|식품|제조|생산|화장품|제약|의약|GMP|fulfillment|RA/QA|QA ?/ ?RA|QA/QC 인턴|품질경영|품질보증|신차|양산|전장부품|개발품질|수입검사|hardware|mechanical|설계 ?검증|회로|silicon|DFT|RTL|verification engineer|(?<!QA/)\\bQC\\b",
-      "reason": "소프트웨어 QA가 아닌 직무로 보임"
+      "match": "ICQA|상품|카탈로그|catalog|로켓프레시|물류센터|식품|제조|생산|화장품|제약|의약|GMP|fulfillment|RA/QA|QA ?/ ?RA|QA/QC 인턴|품질경영|품질보증|신차|양산|전장부품|개발품질|수입검사|hardware|mechanical|설계 ?검증|회로|silicon|DFT|RTL|verification engineer|(?<!QA/)\\bQC\\b|부품품질|품질고문|품질기획|품질관리 담당|장비품질|임플란트|HW/|개발검증기획",
+      "reason": "소프트웨어 QA가 아닌 직무로 보임",
+      "unless": "(SW|S/W|software|소프트웨어).{0,8}(QA|quality|품질|테스트)"
     },
     {
-      "match": "보험설계사|beta test|assistant|번역|localization",
+      "match": "보험설계사|beta test|assistant|번역|localization|침투테스트|penetration|모의해킹|machine learning",
       "reason": "QA 직무가 아닌 것으로 보임"
     }
   ]

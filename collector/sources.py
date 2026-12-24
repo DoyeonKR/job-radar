@@ -50,6 +50,7 @@ def day(value):
 
 
 def job(id, title, company, url, location="", text="", employment="", posted="", updated="", deadline="", years=None):
+    company = re.sub(r"\(주\)|㈜|주식회사|\s*채용$", "", company or "").strip()
     return dict(id=id, title=re.sub(r"\s+", " ", title or "").strip(), company=company, url=url, location=location,
                 text=text, employment=employment, posted=day(posted), updated=day(updated),
                 deadline=day(deadline), years=years)
