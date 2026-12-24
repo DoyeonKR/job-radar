@@ -1,6 +1,6 @@
 {
  "started": "2026-12-24",
- "updated": "2026-12-24T12:52+09:00",
+ "updated": "2026-12-24T13:02+09:00",
  "sources": [
   {
    "key": "greenhouse:tosscareers",
@@ -127,7 +127,7 @@
    "company": "아고다",
    "state": "ok",
    "error": "",
-   "read": 301,
+   "read": 300,
    "kept": 0
   },
   {
@@ -151,7 +151,7 @@
    "company": "GitLab",
    "state": "ok",
    "error": "",
-   "read": 242,
+   "read": 243,
    "kept": 0
   },
   {
@@ -263,7 +263,7 @@
    "company": "Airwallex",
    "state": "ok",
    "error": "",
-   "read": 525,
+   "read": 528,
    "kept": 0
   },
   {
@@ -389,9 +389,9 @@
   {
    "key": "kakao:careers",
    "company": "카카오",
-   "state": "error",
-   "error": "URLError",
-   "read": 0,
+   "state": "ok",
+   "error": "",
+   "read": 99,
    "kept": 1
   },
   {
@@ -847,7 +847,7 @@
    "company": "모두의연구소",
    "state": "ok",
    "error": "",
-   "read": 3,
+   "read": 4,
    "kept": 0
   },
   {
@@ -887,7 +887,7 @@
    "company": "미래엔",
    "state": "ok",
    "error": "",
-   "read": 7,
+   "read": 11,
    "kept": 0
   },
   {
@@ -1413,8 +1413,8 @@
   {
    "key": "saramin:api",
    "company": "사람인",
-   "state": "off",
-   "error": "API 키 없음",
+   "state": "error",
+   "error": "SaraminError 2",
    "read": 0,
    "kept": 0
   }
