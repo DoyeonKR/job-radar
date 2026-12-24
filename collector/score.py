@@ -61,10 +61,14 @@ def role(title, cfg):
     return next((r for r in cfg["title_include"] if re.search(r["match"], title, re.I)), None)
 
 
+def contract(j):
+    return bool(re.search(r"계약|기간제|contract|temporary|파견|단기", f"{j['title']} {j['employment']}", re.I))
+
+
 def judge(j, cfg, today):
-    """점수, 이유, 제외 사유를 붙인 공고를 돌려준다. 직무가 다르면 None."""
+    """점수, 이유, 제외 사유를 붙인 공고를 돌려준다. 직무가 다르거나 계약직이면 None."""
     r = role(j["title"], cfg)
-    if not r:
+    if not r or contract(j):
         return None
     parts = sections(j["text"])
     lines = parts["task"] + parts["must"] + parts["nice"]
@@ -95,8 +99,6 @@ def judge(j, cfg, today):
             fit = 15 if low >= 3 else 11
     aside = next((x["reason"] for x in cfg["title_out"] if re.search(x["match"], j["title"], re.I)
                   and not re.search(x.get("unless", "$^"), j["title"], re.I)), "")
-    if re.search(r"계약|contract|temporary|파견|단기", f"{j['title']} {j['employment']}", re.I):
-        out = "계약직"
     out = aside or out
     regular = bool(re.search(r"정규|full.?time", j["employment"], re.I))
     return {

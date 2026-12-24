@@ -47,7 +47,7 @@ def collect(cfg, old, now, runner=run_source):
         kept = 0
         if found is None:
             for j in before.values():
-                if j["source"] == key and (not j["deadline"] or j["deadline"] >= today):
+                if j["source"] == key and not score.contract(j) and (not j["deadline"] or j["deadline"] >= today):
                     jobs[j["id"]] = j
                     kept += 1
         for raw in found or []:

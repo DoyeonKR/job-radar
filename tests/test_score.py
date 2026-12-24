@@ -47,8 +47,9 @@ def test_career_limits(years, out):
     assert score.judge(job(years=years), CFG, TODAY)["out"] == out
 
 
-def test_contract_is_out():
-    assert score.judge(job(title="QA Specialist (일반계약직)"), CFG, TODAY)["out"] == "계약직"
+@pytest.mark.parametrize("extra", [{"title": "QA Specialist (일반계약직)"}, {"employment": "계약직"}, {"employment": "Temporary"}])
+def test_contract_is_dropped(extra):
+    assert score.judge(job(**extra), CFG, TODAY) is None
 
 
 def test_expired_is_dropped_and_today_kept():
