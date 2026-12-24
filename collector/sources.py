@@ -11,6 +11,20 @@ from datetime import datetime, timezone
 
 AGENT = "job-radar/1.0"
 
+# 오늘 이미 읽은 본문과 목록. 날짜가 바뀌면 pipeline이 비워서 하루 한 번은 모두 다시 읽는다.
+CACHE = {}
+
+
+def once_a_day(key, read):
+    if key not in CACHE:
+        CACHE[key] = read()
+    return CACHE[key]
+
+
+def slowly(url, accept="text/html"):
+    time.sleep(1)
+    return fetch(url, accept)
+
 
 def fetch(url, accept="application/json", tries=3):
     for n in range(tries):
@@ -114,7 +128,7 @@ def allowed(url):
 
 
 def need_allowed(url):
-    ok, maps = allowed(url)
+    ok, maps = once_a_day(f"robots {url}", lambda: allowed(url))
     if not ok:
         raise PermissionError("robots.txt에서 수집을 허용하지 않음")
     return maps
@@ -144,7 +158,7 @@ def greeting(src, wanted):
     """그리팅 채용 페이지. 목록을 읽고, 제목이 맞는 공고만 1초 간격으로 연다."""
     base = f"https://{src['id']}.career.greetinghr.com"
     need_allowed(base + "/")
-    data = queries(fetch(base + "/", "text/html"))
+    data = queries(fetch(CACHE.get(f"list {base}", base + "/"), "text/html"))
     if "openings" not in data:
         for path in sorted(set(re.findall(r'"path":\s*"([A-Za-z0-9_-]+)"', json.dumps(data))))[:8]:
             time.sleep(1)
@@ -153,6 +167,7 @@ def greeting(src, wanted):
             except urllib.error.HTTPError:
                 continue
             if "openings" in data:
+                CACHE[f"list {base}"] = f"{base}/ko/{path}"
                 break
         else:
             raise ValueError("공고 목록을 찾지 못함")
@@ -165,8 +180,7 @@ def greeting(src, wanted):
         place = (spots[0].get("workspacePlace") or {}).get("place") or "한국"
         url, text = f"{base}/ko/o/{o['openingId']}", ""
         if wanted(o["title"]):
-            time.sleep(1)
-            text = greeting_text(fetch(url, "text/html"))
+            text = once_a_day(url, lambda: greeting_text(slowly(url)))
         out.append(job(f"{src['id']}-{o['openingId']}", o["title"], (o.get("group") or {}).get("name") or company, url, place, text,
                        WORK.get(kind, kind), o.get("openDate"), "", o.get("dueDate"),
                        span(career.get("careerFrom"), career.get("careerTo"))))
@@ -194,14 +208,17 @@ def ninehire(src, wanted):
     """나인하이어 채용 페이지. 사이트맵에 있는 공고를 1초 간격으로 연다."""
     base = f"https://{src['id']}.ninehire.site"
     maps = need_allowed(base + "/")
-    links = re.findall(r"<loc>([^<]+/job_posting/[^<]+)</loc>", "".join(fetch(m, "application/xml") for m in maps))
-    out = []
-    for url in links[:60]:
-        time.sleep(1)
+    links = re.findall(r"<loc>([^<]+/job_posting/[^<]+)</loc>(?:\s*<lastmod>([^<]*))?", "".join(fetch(m, "application/xml") for m in maps))
+
+    def read(url):
         try:
-            data = next_data(fetch(url, "text/html"))
+            data = next_data(slowly(url))
         except urllib.error.HTTPError:
-            continue
+            return {}
+        return {k: data.get(k) for k in ("recruitment", "jobPosting")}
+    out = []
+    for url, changed in links[:60]:
+        data = once_a_day(f"{url} {changed}", lambda: read(url))
         r = data.get("recruitment") or {}
         if r.get("status") != "in_progress" or not r.get("jobPostingIsActive"):
             continue
@@ -243,9 +260,7 @@ def naver(src, wanted):
         for j in data["list"]:
             text = ""
             if wanted(j["annoSubject"]):
-                time.sleep(1)
-                page = fetch(j["jobDetailLink"], "text/html")
-                text = plain(page.split('class="detail_wrap"', 1)[-1])
+                text = once_a_day(j["jobDetailLink"], lambda: plain(slowly(j["jobDetailLink"]).split('class="detail_wrap"', 1)[-1]))
             iso = lambda d: f"{d[:4]}-{d[4:6]}-{d[6:8]}" if d else ""
             out.append(job(f"naver-{j['annoId']}", j["annoSubject"], j["sysCompanyCdNm"], j["jobDetailLink"], "한국", text,
                            {"정규": "정규직", "비정규": "계약직"}.get(j["empTypeCdNm"], j["empTypeCdNm"]), iso(j["staYmd"]), "", iso(j["endYmd"])))
@@ -263,9 +278,8 @@ def line(src, wanted):
             continue
         text = ""
         if wanted(j["title"]):
-            time.sleep(1)
-            detail = json.loads(fetch(f"{base}/page-data/ko/jobs/{j['strapiId']}/page-data.json"))
-            text = plain(detail["result"]["data"]["strapiJobs"]["content"])
+            url = f"{base}/page-data/ko/jobs/{j['strapiId']}/page-data.json"
+            text = once_a_day(url, lambda: plain(json.loads(slowly(url))["result"]["data"]["strapiJobs"]["content"]))
         cities = [c["name"] for c in j["cities"]]
         out.append(job(f"line-{j['strapiId']}", j["title"], ", ".join(c["name"] for c in j["companies"]) or src["company"],
                        f"{base}/ko/jobs/{j['strapiId']}/", ", ".join(cities), text,
@@ -282,7 +296,11 @@ class SaraminError(Exception):
 
 
 def saramin(src, wanted):
-    """사람인 공식 오픈 API. SARAMIN_ACCESS_KEY가 있을 때만 쓴다."""
+    """사람인 공식 오픈 API. SARAMIN_ACCESS_KEY가 있을 때만 쓰고, 성공하면 그날은 다시 부르지 않는다."""
+    return once_a_day("saramin", lambda: read_saramin(src))
+
+
+def read_saramin(src):
     out = {}
     for word in src["keywords"]:
         q = urllib.parse.urlencode({"access-key": os.environ["SARAMIN_ACCESS_KEY"], "keywords": word, "count": 110,

@@ -111,7 +111,7 @@ function draw(){
  $('side').innerHTML=now?detail(now):'<p class="none">왼쪽에서 공고를 고르세요.</p>';
  $('move').value=JSON.stringify({mark:S.mark,mine:S.mine});
 }
-$('when').textContent=`${D.updated.slice(0,16).replace('T',' ')} 수집`;
+$('when').textContent=`${D.updated.slice(0,16).replace('T',' ')} 수집, 1시간마다 확인`;
 $('order').value=S.order;
 $('links').innerHTML=D.links.map(l=>`<a href="${esc(safe(l.url))}" target="_blank" rel="noopener noreferrer">${esc(l.name)}</a>`).join('');
 const good=D.sources.filter(s=>s.state==='ok'),bad=D.sources.filter(s=>s.state==='error'),sum=(a,k)=>a.reduce((n,s)=>n+s[k],0);

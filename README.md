@@ -7,7 +7,7 @@
 - 바로 보기: https://doyeonkr.github.io/job-radar/
 - 새로 모아서 보기: `python3 -m collector --open` (Python 3.11 이상, 따로 설치할 것 없음)
 
-GitHub Actions가 매일 오전 7시 43분쯤(한국 시간) 공고를 다시 모아 홈페이지를 갱신합니다.
+GitHub Actions가 1시간마다 새 공고를 확인해 홈페이지를 갱신합니다. 사이트에 부담을 주지 않도록 공고 본문은 하루 한 번만 다시 읽고, 사람인 API도 하루 한 번만 부릅니다.
 
 ## 모으는 곳
 

@@ -14,6 +14,11 @@ SRC = {"type": "greenhouse", "id": "x", "company": "엑스"}
 ONE = CFG | {"sources": {"greenhouse": {"x": "엑스"}}, "manual": []}
 
 
+@pytest.fixture(autouse=True)
+def empty_cache():
+    sources.CACHE.clear()
+
+
 def raw(n, **k):
     return sources.job(**(dict(id=f"x-{n}", title="QA Engineer", company="엑스", url=f"https://e.com/{n}", location="서울") | k))
 
@@ -106,6 +111,10 @@ def test_greeting_finds_list_page_and_opens_only_matching_jobs(monkeypatch):
         ("QA 엔지니어", "엑스", "경기도 성남시", "2027-01-10", [3, 10], "경력 3년 이상"), ("영업", "엑스", "한국", "", None, "")]
     assert base + "/ko/o/8" not in opened
 
+    opened.clear()
+    assert sources.greeting({"id": "x", "company": "엑스"}, lambda t: "QA" in t) == got
+    assert opened == [base + "/ko/jobs"]  # 같은 날에는 목록만 다시 읽는다
+
 
 def test_ninehire_skips_closed_jobs(monkeypatch):
     base = "https://x.ninehire.site"
@@ -146,3 +155,13 @@ def test_saramin_error_shows_code_but_not_key(monkeypatch):
     monkeypatch.setattr(sources, "fetch", lambda *a, **k: json.dumps({"code": 3, "message": "x"}))
     src, found, error = run_source({"type": "saramin", "id": "api", "keywords": ["QA"]}, None)
     assert found is None and error == "SaraminError 3"
+
+
+def test_saramin_is_called_once_a_day_after_success(monkeypatch):
+    monkeypatch.setenv("SARAMIN_ACCESS_KEY", "k")
+    monkeypatch.setattr(sources.time, "sleep", lambda s: None)
+    calls = []
+    monkeypatch.setattr(sources, "fetch", lambda *a, **k: calls.append(1) or json.dumps({"jobs": {"job": []}}))
+    for _ in range(3):
+        sources.saramin({"keywords": ["QA", "SDET"]}, None)
+    assert len(calls) == 2

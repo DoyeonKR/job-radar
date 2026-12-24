@@ -93,13 +93,21 @@ def main():
         cfg |= json.loads(mine.read_text("utf-8"))
     store = base / "data" / "jobs.json"
     old = json.loads(store.read_text("utf-8")) if store.exists() else {}
-    data = collect(cfg, old, datetime.now(ZoneInfo(cfg["timezone"])))
+    now = datetime.now(ZoneInfo(cfg["timezone"]))
+    memo = base / ".cache" / "today.json"
+    kept = json.loads(memo.read_text("utf-8")) if memo.exists() else {}
+    if kept.get("day") == now.date().isoformat():
+        sources.CACHE.update(kept["items"])
+    data = collect(cfg, old, now)
+    memo.parent.mkdir(parents=True, exist_ok=True)
+    memo.write_text(json.dumps({"day": now.date().isoformat(), "items": sources.CACHE}, ensure_ascii=False), "utf-8")
     for s in data["sources"]:
         print(f"{s['state']:5} {s['key']:28} 읽음 {s['read']:4}  남김 {s['kept']:3}  {s['error']}")
     if not any(s["state"] == "ok" for s in data["sources"]):
         sys.exit("모든 사이트에서 수집에 실패해 기존 자료를 그대로 둡니다.")
     store.parent.mkdir(parents=True, exist_ok=True)
-    store.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    if data["jobs"] != old.get("jobs"):  # 바뀐 공고가 없으면 저장소에 새 기록을 남기지 않는다
+        store.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", "utf-8")
     page = base / "dist" / "index.html"
     page.parent.mkdir(parents=True, exist_ok=True)
     page.write_text(build(data, (ROOT / "site" / "template.html").read_text("utf-8")), "utf-8")

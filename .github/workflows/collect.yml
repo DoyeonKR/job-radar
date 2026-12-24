@@ -1,7 +1,7 @@
 name: 공고 수집
 on:
   schedule:
-    - cron: "43 22 * * *" # 매일 오전 7시 43분(한국 시간)
+    - cron: "17 * * * *" # 1시간마다. 깃허브 사정에 따라 몇 분에서 몇십 분 늦을 수 있다
   workflow_dispatch:
   push:
     branches: [main]
@@ -23,13 +23,19 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
-      - run: pip install pytest && python -m pytest -q
+      - if: github.event_name == 'push'
+        run: pip install pytest && python -m pytest -q
+      - uses: actions/cache@v6
+        with:
+          path: .cache
+          key: radar-${{ github.run_id }}
+          restore-keys: radar-
       - run: python -m collector
         env:
           SARAMIN_ACCESS_KEY: ${{ secrets.SARAMIN_ACCESS_KEY }}
       - name: 결과 저장
         run: |
-          git add data dist
+          git add data
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
