@@ -60,7 +60,7 @@ label{font-size:14px;color:var(--soft)}
 </div>
 <main class="board"><ul id="list"></ul><aside class="detail" id="side" aria-live="polite"></aside></main>
 <footer>
-<section><h2>다른 사이트에서 찾기</h2><p>원티드, 사람인, 잡코리아, 점핏은 자동으로 모으지 않습니다. 검색 화면을 바로 열어 보세요.</p><nav id="links"></nav></section>
+<section><h2>다른 사이트에서 찾기</h2><p>자동으로 모으지 못한 공고는 검색 화면을 바로 열어 찾아보세요.</p><nav id="links"></nav></section>
 <section><h2>찾은 공고 담기</h2><form id="add">
 <label for="a-title">직무<input id="a-title" required></label><label for="a-co">회사<input id="a-co" required></label>
 <label for="a-url">공고 주소<input id="a-url" type="url" required placeholder="https://"></label><label for="a-end">마감일<input id="a-end" type="date"></label>
@@ -90,7 +90,7 @@ const due=j=>{if(!j.deadline)return'마감일 없음';const n=gap(j.deadline,tod
 const ul=(t,a)=>a?.length?`<h3>${t}</h3><ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
 function detail(j){
  const m=mark(j),u=safe(j.url);
- return `<h2>${esc(j.title)}</h2><p>${esc(j.company)}</p>
+ return `<h2>${esc(j.title)}</h2><p>${esc(j.company)}${from(j)&&` · 출처 <a href="https://www.saramin.co.kr" target="_blank" rel="noopener noreferrer">사람인</a>`}</p>
  <p style="color:var(--soft)">${[j.location,j.employment,j.career,j.posted&&'첫 게시 '+j.posted].filter(Boolean).map(esc).join(' · ')}</p>
  ${j.out?`<p><em>조건 밖: ${esc(j.out)}</em></p>`:''}
  <div class="acts">${u?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">공고 열기</a>`:''}${[['like','관심'],['applied','지원함'],['hide','숨김']].map(([k,t])=>`<button data-mark="${k}" aria-pressed="${m===k}">${t}</button>`).join('')}${j.own?'<button data-del>삭제</button>':''}</div>
@@ -98,6 +98,7 @@ function detail(j){
  ${j.hits?.length?`<h3>조건과 겹치는 부분</h3><dl>${[...Map.groupBy(j.hits,h=>h.line)].map(([line,hs])=>`<dt>${hs.map(h=>esc(h.label)).join(', ')}</dt><dd>${esc(line)}</dd>`).join('')}</dl>`:''}
  ${ul('하는 일',j.task)}${ul('자격 요건',j.must)}${ul('우대 사항',j.nice)}`;
 }
+const from=j=>j.source?.startsWith('saramin:')?' · 출처 사람인':'';
 const narrow=matchMedia('(max-width:860px)');
 function draw(){
  const q=$('find').value.trim().toLowerCase(),jobs=all();
@@ -105,7 +106,7 @@ function draw(){
  const far='9999',by={score:(a,b)=>!!a.out-!!b.out||(b.score??0)-(a.score??0),deadline:(a,b)=>(a.deadline||far).localeCompare(b.deadline||far)||(b.score??0)-(a.score??0),posted:(a,b)=>(b.posted||'').localeCompare(a.posted||'')};
  const show=jobs.filter(TABS.find(t=>t[0]===tab)[2]).filter(j=>!q||[j.title,j.company,j.location,...(j.hits||[]).flatMap(h=>[h.label,h.line]),...(j.task||[]),...(j.must||[]),...(j.nice||[])].join(' ').toLowerCase().includes(q)).sort(by[S.order]||by.score);
  if(open!==''&&!show.some(j=>j.id===open))open=narrow.matches?'':show[0]?.id??null;
- $('list').innerHTML=show.map(j=>`<li><button class="row" data-id="${esc(j.id)}" aria-expanded="${j.id===open}"><b>${j.score??'–'}</b><span><strong style="color:var(--ink)">${esc(j.title)}</strong>${esc(j.company)}${isNew(j)?' · <em>새 공고</em>':''}<span>${esc(j.career||'')}${j.career?' · ':''}${due(j)}${j.out?' · '+esc(j.out):''}</span></span></button>${narrow.matches&&j.id===open?`<div class="detail">${detail(j)}</div>`:''}</li>`).join('')||`<li class="none">${q?'찾는 말이 들어간 공고가 없습니다.':tab==='new'?'첫 수집 뒤에 새로 올라온 공고가 여기에 나옵니다.':'아직 공고가 없습니다.'}</li>`;
+ $('list').innerHTML=show.map(j=>`<li><button class="row" data-id="${esc(j.id)}" aria-expanded="${j.id===open}"><b>${j.score??'–'}</b><span><strong style="color:var(--ink)">${esc(j.title)}</strong>${esc(j.company)}${from(j)}${isNew(j)?' · <em>새 공고</em>':''}<span>${esc(j.career||'')}${j.career?' · ':''}${due(j)}${j.out?' · '+esc(j.out):''}</span></span></button>${narrow.matches&&j.id===open?`<div class="detail">${detail(j)}</div>`:''}</li>`).join('')||`<li class="none">${q?'찾는 말이 들어간 공고가 없습니다.':tab==='new'?'첫 수집 뒤에 새로 올라온 공고가 여기에 나옵니다.':'아직 공고가 없습니다.'}</li>`;
  const now=show.find(j=>j.id===open);
  $('side').innerHTML=now?detail(now):'<p class="none">왼쪽에서 공고를 고르세요.</p>';
  $('move').value=JSON.stringify({mark:S.mark,mine:S.mine});

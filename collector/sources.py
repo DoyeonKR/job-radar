@@ -273,6 +273,14 @@ def line(src, wanted):
     return out
 
 
+class SaraminError(Exception):
+    """사람인 API가 돌려준 오류 번호를 담는다."""
+
+    def __init__(self, code):
+        super().__init__(code)
+        self.code = code
+
+
 def saramin(src, wanted):
     """사람인 공식 오픈 API. SARAMIN_ACCESS_KEY가 있을 때만 쓴다."""
     out = {}
@@ -280,6 +288,8 @@ def saramin(src, wanted):
         q = urllib.parse.urlencode({"access-key": os.environ["SARAMIN_ACCESS_KEY"], "keywords": word, "count": 110,
                                     "fields": "posting-date,expiration-date"})
         data = json.loads(fetch(f"https://oapi.saramin.co.kr/job-search?{q}"))
+        if "jobs" not in data:
+            raise SaraminError(data.get("code", ""))
         for j in data["jobs"].get("job", []):
             p = j["position"]
             level = p.get("experience-level") or {}

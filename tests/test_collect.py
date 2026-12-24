@@ -6,6 +6,7 @@ from zoneinfo import ZoneInfo
 import pytest
 
 from collector import build, collect, sources
+from collector.pipeline import run_source
 from tests.test_score import CFG
 
 NOW = datetime(2026, 12, 24, 9, tzinfo=ZoneInfo("Asia/Seoul"))
@@ -138,3 +139,10 @@ def test_saramin(monkeypatch):
     monkeypatch.setattr(sources, "fetch", lambda *a, **k: json.dumps(data))
     got = sources.saramin({"keywords": ["QA"]}, None)
     assert got[0]["years"] == [3, 7] and got[0]["location"] == "서울 > 강남구"
+
+
+def test_saramin_error_shows_code_but_not_key(monkeypatch):
+    monkeypatch.setenv("SARAMIN_ACCESS_KEY", "secret-key")
+    monkeypatch.setattr(sources, "fetch", lambda *a, **k: json.dumps({"code": 3, "message": "x"}))
+    src, found, error = run_source({"type": "saramin", "id": "api", "keywords": ["QA"]}, None)
+    assert found is None and error == "SaraminError 3"
