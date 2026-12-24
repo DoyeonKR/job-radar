@@ -1,6 +1,6 @@
 {
  "started": "2026-12-24",
- "updated": "2026-12-24T11:15+09:00",
+ "updated": "2026-12-24T11:16+09:00",
  "sources": [
   {
    "key": "greenhouse:tosscareers",
@@ -133,32 +133,32 @@
   {
    "key": "greeting:hr-suprema",
    "company": "슈프리마",
-   "state": "error",
-   "error": "URLError",
-   "read": 0,
-   "kept": 0
+   "state": "ok",
+   "error": "",
+   "read": 1,
+   "kept": 1
   },
   {
    "key": "greeting:autocrypt",
    "company": "아우토크립트",
    "state": "error",
-   "error": "URLError",
+   "error": "HTTPError 404",
    "read": 0,
    "kept": 0
   },
   {
    "key": "greeting:supercent",
    "company": "슈퍼센트",
-   "state": "error",
-   "error": "URLError",
+   "state": "ok",
+   "error": "",
    "read": 0,
    "kept": 0
   },
   {
    "key": "greeting:mobilinthire",
    "company": "모빌린트",
-   "state": "error",
-   "error": "URLError",
+   "state": "ok",
+   "error": "",
    "read": 0,
    "kept": 0
   },
@@ -773,6 +773,87 @@
    ],
    "nice": [],
    "source": "greenhouse:tosscareers",
+   "first_seen": "2026-12-24",
+   "applied": false
+  },
+  {
+   "id": "hr-suprema-216726",
+   "title": "[슈프리마_BS개발] SW Quality Engineer 모집",
+   "company": "슈프리마",
+   "url": "https://hr-suprema.career.greetinghr.com/ko/o/216726",
+   "location": "한국",
+   "employment": "",
+   "posted": "",
+   "deadline": "",
+   "career": "4년 이상",
+   "score": 76,
+   "breakdown": [
+    [
+     "직무",
+     28,
+     35
+    ],
+    [
+     "업무·기술",
+     31,
+     45
+    ],
+    [
+     "경력",
+     15,
+     15
+    ],
+    [
+     "고용 형태",
+     2,
+     5
+    ]
+   ],
+   "role": "소프트웨어 품질 직무",
+   "hits": [
+    {
+     "label": "테스트 자동화",
+     "points": 12,
+     "line": "자동화 테스트 ​코드 ​작성 ​및 유지보수"
+    },
+    {
+     "label": "AI 활용",
+     "points": 6,
+     "line": "AI 도구를 업무에 활용하는 데 열린 자세를 가진 분"
+    },
+    {
+     "label": "QA 프로세스 개선",
+     "points": 5,
+     "line": "아래와 ​같이 검증 ​프로세스를 운영해요."
+    },
+    {
+     "label": "모바일·웹",
+     "points": 4,
+     "line": "출입통제 시스템 ​SW(BioStar 서버, 웹/모바일 클라이언트)를 ​검증해요."
+    },
+    {
+     "label": "테스트 설계",
+     "points": 4,
+     "line": "요구사항 분석부터 Test Case 설계·도출까지 주도적으로 수행해본 분"
+    }
+   ],
+   "out": "",
+   "task": [
+    "출입통제 시스템 ​SW(BioStar 서버, 웹/모바일 클라이언트)를 ​검증해요.",
+    "아래와 ​같이 검증 ​프로세스를 운영해요.",
+    "요구사항 ​분석 (연관성·영향도·상황별 ​동작 ​검토)"
+   ],
+   "must": [
+    "요구사항 분석부터 Test Case 설계·도출까지 주도적으로 수행해본 분",
+    "자동화 테스트 코드를 읽고 의도를 파악하며 리뷰할 수 있는 분",
+    "AI 도구를 업무에 활용하는 데 열린 자세를 가진 분"
+   ],
+   "nice": [
+    "웹 기반 SW QA 경험자",
+    "출입통제 시스템 도메인 검증 경험자",
+    "테스트 전략을 수립하고 한 제품·한 사이클의 품질을 책임져본 경험"
+   ],
+   "source": "greeting:hr-suprema",
    "first_seen": "2026-12-24",
    "applied": false
   },
