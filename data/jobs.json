@@ -1,6 +1,6 @@
 {
  "started": "2026-12-24",
- "updated": "2026-12-24T11:16+09:00",
+ "updated": "2026-12-24T11:17+09:00",
  "sources": [
   {
    "key": "greenhouse:tosscareers",
@@ -23,7 +23,7 @@
    "company": "쿠팡",
    "state": "ok",
    "error": "",
-   "read": 665,
+   "read": 666,
    "kept": 0
   },
   {
@@ -135,23 +135,23 @@
    "company": "슈프리마",
    "state": "ok",
    "error": "",
-   "read": 1,
+   "read": 21,
    "kept": 1
   },
   {
    "key": "greeting:autocrypt",
    "company": "아우토크립트",
-   "state": "error",
-   "error": "HTTPError 404",
-   "read": 0,
-   "kept": 0
+   "state": "ok",
+   "error": "",
+   "read": 27,
+   "kept": 3
   },
   {
    "key": "greeting:supercent",
    "company": "슈퍼센트",
    "state": "ok",
    "error": "",
-   "read": 0,
+   "read": 18,
    "kept": 0
   },
   {
@@ -159,7 +159,7 @@
    "company": "모빌린트",
    "state": "ok",
    "error": "",
-   "read": 0,
+   "read": 28,
    "kept": 0
   },
   {
@@ -451,6 +451,97 @@
     "이슈 트래킹 도구(Jira 등)를 활용한 QA 프로세스 운영 경험이 있는 분"
    ],
    "source": "greenhouse:tosscareers",
+   "first_seen": "2026-12-24",
+   "applied": false
+  },
+  {
+   "id": "autocrypt-245885",
+   "title": "모빌리티 보안 솔루션 QA/QC 엔지니어 [경력]",
+   "company": "아우토크립트",
+   "url": "https://autocrypt.career.greetinghr.com/ko/o/245885",
+   "location": "한국",
+   "employment": "",
+   "posted": "",
+   "deadline": "",
+   "career": "3년 이상",
+   "score": 86,
+   "breakdown": [
+    [
+     "직무",
+     30,
+     35
+    ],
+    [
+     "업무·기술",
+     39,
+     45
+    ],
+    [
+     "경력",
+     15,
+     15
+    ],
+    [
+     "고용 형태",
+     2,
+     5
+    ]
+   ],
+   "role": "QA 담당 직무",
+   "hits": [
+    {
+     "label": "테스트 자동화",
+     "points": 12,
+     "line": "Gherkin/Cucumber, Playwright, Postman, Python 등을 활용한 테스트 시나리오 작성 및 자동화 스크립트 개발·운영"
+    },
+    {
+     "label": "Playwright·Appium",
+     "points": 6,
+     "line": "Gherkin/Cucumber, Playwright, Postman, Python 등을 활용한 테스트 시나리오 작성 및 자동화 스크립트 개발·운영"
+    },
+    {
+     "label": "API 테스트",
+     "points": 5,
+     "line": "HTTP, REST API 등 웹·서버 통신에 대한 이해와 API 기반 기능 테스트 역량을 갖춘 분"
+    },
+    {
+     "label": "QA 프로세스 개선",
+     "points": 5,
+     "line": "테스트 계획 수립, 테스트 케이스 설계, 결함 추적 및 결과 보고 등 테스트 프로세스 전반을 주도적으로 수행한 경험이 있는 분"
+    },
+    {
+     "label": "모바일·웹",
+     "points": 4,
+     "line": "관리 콘솔 웹 UI 및 PKI 인증서 라이프사이클 검증"
+    },
+    {
+     "label": "테스트 설계",
+     "points": 4,
+     "line": "모빌리티 보안 표준(ISO 15118, IEEE 1609.2, RFC 5280 등) 기반 테스트 케이스 설계 및 기능 검증"
+    },
+    {
+     "label": "Python",
+     "points": 3,
+     "line": "Gherkin/Cucumber, Playwright, Postman, Python 등을 활용한 테스트 시나리오 작성 및 자동화 스크립트 개발·운영"
+    }
+   ],
+   "out": "",
+   "task": [
+    "모빌리티 보안 표준(ISO 15118, IEEE 1609.2, RFC 5280 등) 기반 테스트 케이스 설계 및 기능 검증",
+    "솔루션 릴리즈에 따른 기능·회귀·통합 테스트 및 품질 검증",
+    "관리 콘솔 웹 UI 및 PKI 인증서 라이프사이클 검증"
+   ],
+   "must": [
+    "소프트웨어 QA, 시스템 테스트 또는 솔루션 검증 관련 경력 3년 이상인 분",
+    "컴퓨터공학, 정보통신, 정보보안 등 관련 학과 학사 이상 졸업자",
+    "테스트 계획 수립, 테스트 케이스 설계, 결함 추적 및 결과 보고 등 테스트 프로세스 전반을 주도적으로 수행한 경험이 있는 분"
+   ],
+   "nice": [
+    "PKI, X.509 인증서, 암호화 알고리즘 등 보안 솔루션 및 인증 체계 검증 경험이 있는 분",
+    "Cucumber 및 Gherkin을 활용한 테스트 시나리오 설계 경험이 있는 분",
+    "Playwright 기반 E2E 테스트 및 웹 테스트 자동화 경험이 있는 분"
+   ],
+   "source": "greeting:autocrypt",
    "first_seen": "2026-12-24",
    "applied": false
   },
@@ -935,6 +1026,82 @@
    "applied": false
   },
   {
+   "id": "autocrypt-131385",
+   "title": "소프트웨어 테스트 엔지니어 [경력]",
+   "company": "아우토크립트",
+   "url": "https://autocrypt.career.greetinghr.com/ko/o/131385",
+   "location": "한국",
+   "employment": "",
+   "posted": "",
+   "deadline": "",
+   "career": "3년 이상",
+   "score": 72,
+   "breakdown": [
+    [
+     "직무",
+     28,
+     35
+    ],
+    [
+     "업무·기술",
+     27,
+     45
+    ],
+    [
+     "경력",
+     15,
+     15
+    ],
+    [
+     "고용 형태",
+     2,
+     5
+    ]
+   ],
+   "role": "소프트웨어 품질 직무",
+   "hits": [
+    {
+     "label": "테스트 자동화",
+     "points": 12,
+     "line": "테스트 자동화 스크립트 작성 및 유지보수(Python, Shell Script)"
+    },
+    {
+     "label": "테스트 도구·플랫폼 개발",
+     "points": 7,
+     "line": "테스트 도구(Coverity Analysis, Vector CAST, gcov 등) 1개 이상 사용 경험"
+    },
+    {
+     "label": "QA 프로세스 개선",
+     "points": 5,
+     "line": "개발·품질팀과의 검증 협업 및 국제 표준 기반 테스트 프로세스 수행 경험"
+    },
+    {
+     "label": "Python",
+     "points": 3,
+     "line": "테스트 자동화 스크립트 작성 및 유지보수(Python, Shell Script)"
+    }
+   ],
+   "out": "",
+   "task": [
+    "테스트 ​환경 구성 ​및 운용",
+    "고객 ​요구사항 ​분석 및 테스트 ​케이스 설계, ​수행, 문서화",
+    "테스트 커버리지 및 품질 메트릭 분석, 결함 리포팅 및 이슈 트래킹"
+   ],
+   "must": [
+    "관련 분야 3년 이상 경력",
+    ".a/.so/.hex 등 소프트웨어 산출물 테스트 경험",
+    "개발·품질팀과의 검증 협업 및 국제 표준 기반 테스트 프로세스 수행 경험"
+   ],
+   "nice": [
+    "전기전자, 컴퓨터, 시스템,소프트웨어 공학 등 관련 전공",
+    "ISTQB 또는 CSTS 등 테스트 관련 자격증 보유",
+    "디버깅 도구(T32 등) 사용을 통한 분석 기반 검증 경험"
+   ],
+   "source": "greeting:autocrypt",
+   "first_seen": "2026-12-24",
+   "applied": false
+  },
+  {
    "id": "tosscareers-5358408003",
    "title": "QA Manager",
    "company": "토스뱅크",
@@ -1194,6 +1361,61 @@
    ],
    "nice": [],
    "source": "greenhouse:tosscareers",
+   "first_seen": "2026-12-24",
+   "applied": false
+  },
+  {
+   "id": "autocrypt-238154",
+   "title": "자동차 사이버보안 테스트 엔지니어 [병특 전문연 가능]",
+   "company": "아우토크립트",
+   "url": "https://autocrypt.career.greetinghr.com/ko/o/238154",
+   "location": "한국",
+   "employment": "",
+   "posted": "",
+   "deadline": "",
+   "career": "경력 조건이 공고에 없음",
+   "score": 38,
+   "breakdown": [
+    [
+     "직무",
+     26,
+     35
+    ],
+    [
+     "업무·기술",
+     0,
+     45
+    ],
+    [
+     "경력",
+     10,
+     15
+    ],
+    [
+     "고용 형태",
+     2,
+     5
+    ]
+   ],
+   "role": "QA 직무",
+   "hits": [],
+   "out": "",
+   "task": [
+    "1) 자동차 사이버보안 테스트 수행",
+    "CSTP를 활용한 체크리스트 기반 보안 취약점 점검",
+    "Fuzzer를 활용한 퍼징 테스트 수행"
+   ],
+   "must": [
+    "컴퓨터·전자·자동차·사이버보안 등 관련 분야의 지식 또는 경험을 보유하신 분",
+    "네트워크 프로토콜의 기본 개념을 이해하고 로그 및 패킷 분석이 가능하신 분",
+    "고객 및 유관 부서와 원활하게 소통하고 기술 내용을 문서화할 수 있는 분"
+   ],
+   "nice": [
+    "자동차 OEM, 부품사 등 자동차 산업 관련 프로젝트 또는 업무 경험이 있으신 분",
+    "CAN, DoIP, SOME/IP, Bluetooth, Wi-Fi 등 차량·네트워크 프로토콜에 대한 이해 또는 활용 경험이 있으신 분",
+    "Linux 환경에서 시스템 및 보안 점검을 수행한 경험이 있으신 분"
+   ],
+   "source": "greeting:autocrypt",
    "first_seen": "2026-12-24",
    "applied": false
   }
