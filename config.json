@@ -44,7 +44,7 @@
     {"type": "ashby", "id": "openai", "company": "OpenAI"},
     {"type": "ashby", "id": "notion", "company": "노션"},
     {"type": "greeting", "id": "hr-suprema", "path": "/ko/apply", "company": "슈프리마"},
-    {"type": "greeting", "id": "autocrypt", "path": "/ko/positions", "company": "아우토크립트"},
+    {"type": "greeting", "id": "autocrypt", "path": "/en/positions", "company": "아우토크립트"},
     {"type": "greeting", "id": "supercent", "path": "/ko/position", "company": "슈퍼센트"},
     {"type": "greeting", "id": "mobilinthire", "path": "/ko/recruit", "company": "모빌린트"},
     {"type": "saramin", "id": "saramin", "company": "사람인", "keywords": ["QA 엔지니어", "테스트 자동화", "SDET"]}

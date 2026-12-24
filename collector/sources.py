@@ -126,10 +126,11 @@ def greeting(src, wanted):
         raise ValueError("공고 목록을 찾지 못함")
     out = []
     for num, title in found.items():
+        url = f"{base}/ko/o/{num}"
         if not wanted(title):
+            out.append(job(f"{src['id']}-{num}", title, src["company"], url, "한국"))
             continue
         time.sleep(1)
-        url = f"{base}/ko/o/{num}"
         detail = fetch(url, "text/html")
         ld = ld_posting(detail)
         address = ld.get("jobLocation") or {}

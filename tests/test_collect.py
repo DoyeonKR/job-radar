@@ -78,7 +78,8 @@ def test_greeting(monkeypatch):
     monkeypatch.setattr(sources, "fetch", fetch)
     monkeypatch.setattr(sources.time, "sleep", lambda s: None)
     got = sources.greeting({"id": "x", "path": "/ko/apply", "company": "엑스"}, lambda t: "QA" in t)
-    assert [(j["title"], j["location"], j["deadline"]) for j in got] == [("QA 엔지니어", "경기 성남시", "2027-01-10")]
+    assert [(j["title"], j["location"], j["deadline"]) for j in got] == [
+        ("QA 엔지니어", "경기 성남시", "2027-01-10"), ("영업", "한국", "")]
     assert not any(u.endswith("/8") for u in opened)
 
 
