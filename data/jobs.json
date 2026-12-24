@@ -1,13 +1,13 @@
 {
  "started": "2026-12-24",
- "updated": "2026-12-24T13:16+09:00",
+ "updated": "2026-12-24T20:28+09:00",
  "sources": [
   {
    "key": "greenhouse:tosscareers",
    "company": "토스",
    "state": "ok",
    "error": "",
-   "read": 441,
+   "read": 442,
    "kept": 8
   },
   {
@@ -55,7 +55,7 @@
    "company": "데이터브릭스",
    "state": "ok",
    "error": "",
-   "read": 722,
+   "read": 725,
    "kept": 0
   },
   {
@@ -71,7 +71,7 @@
    "company": "엘라스틱",
    "state": "ok",
    "error": "",
-   "read": 315,
+   "read": 316,
    "kept": 0
   },
   {
@@ -79,7 +79,7 @@
    "company": "몽고DB",
    "state": "ok",
    "error": "",
-   "read": 445,
+   "read": 444,
    "kept": 0
   },
   {
@@ -87,7 +87,7 @@
    "company": "애피어",
    "state": "ok",
    "error": "",
-   "read": 55,
+   "read": 53,
    "kept": 0
   },
   {
@@ -127,7 +127,7 @@
    "company": "아고다",
    "state": "ok",
    "error": "",
-   "read": 300,
+   "read": 296,
    "kept": 0
   },
   {
@@ -151,7 +151,7 @@
    "company": "GitLab",
    "state": "ok",
    "error": "",
-   "read": 243,
+   "read": 245,
    "kept": 0
   },
   {
@@ -183,7 +183,7 @@
    "company": "Bybit",
    "state": "ok",
    "error": "",
-   "read": 174,
+   "read": 172,
    "kept": 0
   },
   {
@@ -215,7 +215,7 @@
    "company": "IMC",
    "state": "ok",
    "error": "",
-   "read": 141,
+   "read": 140,
    "kept": 0
   },
   {
@@ -255,7 +255,7 @@
    "company": "포티투닷",
    "state": "ok",
    "error": "",
-   "read": 130,
+   "read": 131,
    "kept": 14
   },
   {
@@ -263,7 +263,7 @@
    "company": "Airwallex",
    "state": "ok",
    "error": "",
-   "read": 529,
+   "read": 527,
    "kept": 0
   },
   {
@@ -383,7 +383,7 @@
    "company": "엑솔라",
    "state": "ok",
    "error": "",
-   "read": 177,
+   "read": 176,
    "kept": 0
   },
   {
@@ -399,7 +399,7 @@
    "company": "네이버",
    "state": "ok",
    "error": "",
-   "read": 29,
+   "read": 34,
    "kept": 0
   },
   {
@@ -407,7 +407,7 @@
    "company": "라인",
    "state": "ok",
    "error": "",
-   "read": 25,
+   "read": 24,
    "kept": 1
   },
   {
@@ -415,7 +415,7 @@
    "company": "슈프리마 그룹",
    "state": "ok",
    "error": "",
-   "read": 21,
+   "read": 19,
    "kept": 1
   },
   {
@@ -487,7 +487,7 @@
    "company": "넥스트증권",
    "state": "ok",
    "error": "",
-   "read": 19,
+   "read": 20,
    "kept": 0
   },
   {
@@ -591,7 +591,7 @@
    "company": "에피드게임즈",
    "state": "ok",
    "error": "",
-   "read": 20,
+   "read": 21,
    "kept": 1
   },
   {
@@ -687,7 +687,7 @@
    "company": "모레",
    "state": "ok",
    "error": "",
-   "read": 9,
+   "read": 10,
    "kept": 0
   },
   {
@@ -4083,7 +4083,7 @@
    "location": "경기도 성남시 분당구 정자일로 248 파크뷰타워 17층",
    "employment": "정규직",
    "posted": "2026-08-31",
-   "deadline": "",
+   "deadline": "2027-03-31",
    "career": "4년 이상",
    "score": 79,
    "breakdown": [
