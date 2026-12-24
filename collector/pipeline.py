@@ -15,7 +15,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def expand(cfg):
-    return [{"type": kind, "id": id, "company": name, "keywords": cfg.get("saramin_keywords")}
+    return [{"type": kind, "id": id, "company": name, "keywords": cfg.get("saramin_keywords"),
+             "job_url": cfg.get("job_urls", {}).get(id)}
             for kind, ids in cfg["sources"].items() for id, name in ids.items()]
 
 

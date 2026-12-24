@@ -165,3 +165,10 @@ def test_saramin_is_called_once_a_day_after_success(monkeypatch):
     for _ in range(3):
         sources.saramin({"keywords": ["QA", "SDET"]}, None)
     assert len(calls) == 2
+
+
+def test_greenhouse_builds_job_url_when_api_gives_only_home(monkeypatch):
+    data = {"jobs": [{"id": 5, "title": "Software Engineer - Test ", "absolute_url": "https://e.com?gh_jid=5"}]}
+    monkeypatch.setattr(sources, "fetch", lambda *a, **k: json.dumps(data))
+    got = sources.greenhouse(SRC | {"job_url": "https://e.com/career/{slug}-{id}"}, None)
+    assert got[0]["url"] == "https://e.com/career/software-engineer-test-5"

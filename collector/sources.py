@@ -81,8 +81,12 @@ def greenhouse(src, wanted):
 
         if pick("미노출") == "True":
             continue
+        url = j["absolute_url"]
+        if src.get("job_url"):  # API가 채용 첫 화면 주소만 주는 회사는 공고 주소를 직접 만든다
+            slug = re.sub(r"[^0-9a-z가-힣]+", "-", j["title"].lower()).strip("-")
+            url = src["job_url"].format(id=j["id"], slug=slug)
         out.append(job(
-            f"{src['id']}-{j['id']}", j["title"], pick("소속 자회사|^Corporate$") or src["company"], j["absolute_url"],
+            f"{src['id']}-{j['id']}", j["title"], pick("소속 자회사|^Corporate$") or src["company"], url,
             (j.get("location") or {}).get("name", ""), pick("Job Description") or plain(j.get("content")),
             pick("^Employment[_ ]Type$"), j.get("first_published"), j.get("updated_at"),
             j.get("application_deadline") or pick("클로징 일자|Valid Through")))

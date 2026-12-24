@@ -336,5 +336,9 @@
       "match": "보험설계사|beta test|assistant|번역|localization|침투테스트|penetration|모의해킹|machine learning",
       "reason": "QA 직무가 아닌 것으로 보임"
     }
-  ]
+  ],
+  "job_urls": {
+    "daangn": "https://careers.daangn.com/jobs/role/{id}/",
+    "furiosaai": "https://furiosa.ai/career/{slug}-{id}?gh_jid={id}"
+  }
 }
