@@ -1,6 +1,6 @@
 {
  "started": "2026-12-24",
- "updated": "2026-12-24T13:02+09:00",
+ "updated": "2026-12-24T13:14+09:00",
  "sources": [
   {
    "key": "greenhouse:tosscareers",
@@ -8,7 +8,7 @@
    "state": "ok",
    "error": "",
    "read": 441,
-   "kept": 13
+   "kept": 8
   },
   {
    "key": "greenhouse:daangn",
@@ -24,7 +24,7 @@
    "state": "ok",
    "error": "",
    "read": 667,
-   "kept": 5
+   "kept": 4
   },
   {
    "key": "greenhouse:krafton",
@@ -263,7 +263,7 @@
    "company": "Airwallex",
    "state": "ok",
    "error": "",
-   "read": 528,
+   "read": 529,
    "kept": 0
   },
   {
@@ -271,7 +271,7 @@
    "company": "Snowflake",
    "state": "ok",
    "error": "",
-   "read": 399,
+   "read": 398,
    "kept": 0
   },
   {
@@ -392,7 +392,7 @@
    "state": "ok",
    "error": "",
    "read": 99,
-   "kept": 1
+   "kept": 0
   },
   {
    "key": "naver:recruit",
@@ -400,7 +400,7 @@
    "state": "ok",
    "error": "",
    "read": 29,
-   "kept": 1
+   "kept": 0
   },
   {
    "key": "line:careers",
@@ -608,7 +608,7 @@
    "state": "ok",
    "error": "",
    "read": 20,
-   "kept": 1
+   "kept": 0
   },
   {
    "key": "greeting:masangsoft",
@@ -616,7 +616,7 @@
    "state": "ok",
    "error": "",
    "read": 3,
-   "kept": 1
+   "kept": 0
   },
   {
    "key": "greeting:bigfiregames",
@@ -648,7 +648,7 @@
    "state": "ok",
    "error": "",
    "read": 31,
-   "kept": 2
+   "kept": 1
   },
   {
    "key": "greeting:travel-wallet",
@@ -744,7 +744,7 @@
    "state": "ok",
    "error": "",
    "read": 78,
-   "kept": 4
+   "kept": 3
   },
   {
    "key": "greeting:huvitz",
@@ -760,7 +760,7 @@
    "state": "ok",
    "error": "",
    "read": 5,
-   "kept": 1
+   "kept": 0
   },
   {
    "key": "greeting:ahnlabcloudmate",
@@ -968,7 +968,7 @@
    "state": "ok",
    "error": "",
    "read": 37,
-   "kept": 2
+   "kept": 1
   },
   {
    "key": "greeting:altiall",
@@ -1168,7 +1168,7 @@
    "state": "ok",
    "error": "",
    "read": 17,
-   "kept": 1
+   "kept": 0
   },
   {
    "key": "ninehire:visionextcareers",
@@ -5505,107 +5505,6 @@
    "applied": false
   },
   {
-   "id": "umosone-245252",
-   "title": "QA Engineer (1년 계약직)",
-   "company": "UMOS ONE",
-   "url": "https://umosone.career.greetinghr.com/ko/o/245252",
-   "location": "서울특별시 서초구 서초대로77길 55",
-   "employment": "계약직",
-   "posted": "2026-11-17",
-   "deadline": "",
-   "career": "1년 이상",
-   "score": 88,
-   "breakdown": [
-    [
-     "직무",
-     30,
-     35
-    ],
-    [
-     "업무·기술",
-     45,
-     45
-    ],
-    [
-     "경력",
-     11,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "QA 담당 직무",
-   "hits": [
-    {
-     "label": "테스트 자동화",
-     "points": 12,
-     "line": "Playwright, Selenium 등 테스트 자동화 도구 사용 경험이 있는 분"
-    },
-    {
-     "label": "Playwright·Appium",
-     "points": 6,
-     "line": "Playwright, Selenium 등 테스트 자동화 도구 사용 경험이 있는 분"
-    },
-    {
-     "label": "AI 활용",
-     "points": 6,
-     "line": "요구사항을 분석해 테스트 케이스를 설계·수행하고, AI 도구를 활용해 시나리오와 예외 케이스를 보완합니다."
-    },
-    {
-     "label": "CI/CD·배포",
-     "points": 5,
-     "line": "기획/개발과 협업하여 배포 일정에 맞춰 맡은 범위의 검증 업무를 수행합니다."
-    },
-    {
-     "label": "API 테스트",
-     "points": 5,
-     "line": "API 단위 검증을 통해 화면에서 드러나지 않는 데이터 정합성 이슈를 확인합니다."
-    },
-    {
-     "label": "QA 프로세스 개선",
-     "points": 5,
-     "line": "Git 또는 JIRA 기반 개발 프로세스와 소프트웨어 개발 사이클을 경험해 본 분"
-    },
-    {
-     "label": "모바일·웹",
-     "points": 4,
-     "line": "UMOS ONE 웹·모바일 서비스의 기능/비기능 테스트를 수행합니다."
-    },
-    {
-     "label": "테스트 설계",
-     "points": 4,
-     "line": "요구사항을 분석해 테스트 케이스를 설계·수행하고, AI 도구를 활용해 시나리오와 예외 케이스를 보완합니다."
-    },
-    {
-     "label": "의료·기기 연동",
-     "points": 3,
-     "line": "모바일 앱(Flutter 등) QA 및 다양한 디바이스 대응 경험이 있는 분"
-    }
-   ],
-   "out": "계약직",
-   "task": [
-    "UMOS ONE 웹·모바일 서비스의 기능/비기능 테스트를 수행합니다.",
-    "요구사항을 분석해 테스트 케이스를 설계·수행하고, AI 도구를 활용해 시나리오와 예외 케이스를 보완합니다.",
-    "발견한 결함을 등록하고, 우선순위 분류부터 수정 확인까지 진행합니다."
-   ],
-   "must": [
-    "웹·모바일 서비스 QA 경력 1년 이상 (도메인 무관)",
-    "테스트 케이스 작성 및 결함 분석, 리포팅 경험이 있는 분",
-    "WEB, APP, API 서비스의 구조를 이해하고, 화면뿐 아니라 동작 방식까지 파악하려는 분"
-   ],
-   "nice": [
-    "물류/SCM(TMS, WMS, FMS 등) 또는 B2B 서비스 QA 경험이 있는 분",
-    "Postman 등을 활용한 API 테스트 경험이 있는 분",
-    "Playwright, Selenium 등 테스트 자동화 도구 사용 경험이 있는 분"
-   ],
-   "source": "greeting:umosone",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
    "id": "dno-246467",
    "title": "Penetration Test Engineer (모의해킹 엔지니어)",
    "company": "디노티시아",
@@ -6087,78 +5986,6 @@
    "applied": false
   },
   {
-   "id": "tosscareers-4083694003",
-   "title": "QA Specialist",
-   "company": "토스",
-   "url": "https://toss.im/career/job-detail?gh_jid=4083694003",
-   "location": "Seoul",
-   "employment": "계약직",
-   "posted": "2020-06-23",
-   "deadline": "",
-   "career": "경력 조건이 공고에 없음",
-   "score": 63,
-   "breakdown": [
-    [
-     "직무",
-     26,
-     35
-    ],
-    [
-     "업무·기술",
-     25,
-     45
-    ],
-    [
-     "경력",
-     10,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "QA 직무",
-   "hits": [
-    {
-     "label": "테스트 자동화",
-     "points": 12,
-     "line": "반복적인 검증 업무를 자동화로 전환하고, 유지 보수해요."
-    },
-    {
-     "label": "QA 프로세스 개선",
-     "points": 5,
-     "line": "팀원들과 함께 토스 앱 릴리즈 프로세스 전반에 참여하며 신규 기능과 변경사항의 품질을 검증해요."
-    },
-    {
-     "label": "모바일·웹",
-     "points": 4,
-     "line": "토스페이 결제 서비스(App / Web) 전반의 품질 검증 업무를 수행해요."
-    },
-    {
-     "label": "테스트 설계",
-     "points": 4,
-     "line": "Test Case를 지속적으로 관리하고 개선하며, 테스트 커버리지를 높이기 위한 다양한 활동을 수행해요."
-    }
-   ],
-   "out": "계약직",
-   "task": [
-    "토스페이 결제 서비스(App / Web) 전반의 품질 검증 업무를 수행해요.",
-    "팀원들과 함께 토스 앱 릴리즈 프로세스 전반에 참여하며 신규 기능과 변경사항의 품질을 검증해요.",
-    "Test Case를 지속적으로 관리하고 개선하며, 테스트 커버리지를 높이기 위한 다양한 활동을 수행해요."
-   ],
-   "must": [
-    "자동화 스크립트를 읽고 수정하거나, API를 직접 호출해 테스트 환경을 세팅할 수 있는 능력이 필요해요.",
-    "컴퓨터공학 관련 학과를 전공했거나, 언어와 무관하게 코딩을 해본 경험이 있는 분이면 좋아요.",
-    "꼼꼼함이 가장 큰 장점이신 분이 필요해요."
-   ],
-   "nice": [],
-   "source": "greenhouse:tosscareers",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
    "id": "111percent-247569",
    "title": "게임 QA",
    "company": "111퍼센트",
@@ -6232,82 +6059,6 @@
    ],
    "nice": [],
    "source": "greeting:111percent",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
-   "id": "hanwhavision-RLCpepvt",
-   "title": "SW QA(계약직)",
-   "company": "한화비전",
-   "url": "https://hanwhavision.ninehire.site/job_posting/RLCpepvt",
-   "location": "경기 성남시 분당구 판교로319번길 6",
-   "employment": "contractor",
-   "posted": "2026-06-08",
-   "deadline": "",
-   "career": "2~6년",
-   "score": 62,
-   "breakdown": [
-    [
-     "직무",
-     28,
-     35
-    ],
-    [
-     "업무·기술",
-     32,
-     45
-    ],
-    [
-     "경력",
-     0,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "소프트웨어 품질 직무",
-   "hits": [
-    {
-     "label": "테스트 자동화",
-     "points": 12,
-     "line": "자동화 테스트 도구 활용 경험 (Selenium, Cypress, Playwright 등)이 있으신 분"
-    },
-    {
-     "label": "테스트 도구·플랫폼 개발",
-     "points": 7,
-     "line": "자동화 테스트 도구 활용 경험 (Selenium, Cypress, Playwright 등)이 있으신 분"
-    },
-    {
-     "label": "Playwright·Appium",
-     "points": 6,
-     "line": "자동화 테스트 도구 활용 경험 (Selenium, Cypress, Playwright 등)이 있으신 분"
-    },
-    {
-     "label": "테스트 설계",
-     "points": 4,
-     "line": "테스트 케이스 설계, 실행, 결함 관리에 대한 깊은 이해가 있으신 분"
-    },
-    {
-     "label": "Python",
-     "points": 3,
-     "line": "(우대) 스크립트 언어(Python, JavaScript, Playwright, Selenium 등) 활용 능력을 보유하신 분"
-    }
-   ],
-   "out": "계약직",
-   "task": [],
-   "must": [
-    "SW QA 경험을 2년 이상 보유하신 분",
-    "애자일/스크럼 개발 방법론에 대한 이해 및 실무 경험이 있으신 분",
-    "테스트 케이스 설계, 실행, 결함 관리에 대한 깊은 이해가 있으신 분"
-   ],
-   "nice": [
-    "※ 해당 포지션은 1년 단위로 계약하며, 내부 평가를 통해 계약 연장 또는 종료가 되는 포지션입니다.",
-    "※ '27년 1분기 내 수내사옥(휴맥스빌리지)로 이전 예정입니다."
-   ],
-   "source": "ninehire:hanwhavision",
    "first_seen": "2026-12-24",
    "applied": false
   },
@@ -6530,73 +6281,6 @@
    "applied": false
   },
   {
-   "id": "makinarocks-248425",
-   "title": "[QA] QA Engineer (계약직)",
-   "company": "마키나락스",
-   "url": "https://makinarocks.career.greetinghr.com/ko/o/248425",
-   "location": "대한민국 서울특별시 서초구 강남대로 343",
-   "employment": "계약직",
-   "posted": "2026-12-14",
-   "deadline": "",
-   "career": "경력 조건이 공고에 없음",
-   "score": 56,
-   "breakdown": [
-    [
-     "직무",
-     30,
-     35
-    ],
-    [
-     "업무·기술",
-     14,
-     45
-    ],
-    [
-     "경력",
-     10,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "QA 담당 직무",
-   "hits": [
-    {
-     "label": "CI/CD·배포",
-     "points": 5,
-     "line": "머신러닝 개념과 모델 개발 · 배포 과정을 배울 의지가 있는 분"
-    },
-    {
-     "label": "QA 프로세스 개선",
-     "points": 5,
-     "line": "QA 프로세스를 새로 도입하거나 체계적으로 개선해 본 경험이 있으신 분"
-    },
-    {
-     "label": "모바일·웹",
-     "points": 4,
-     "line": "Web 서비스에 대한 이해 및 경험이 있으신 분"
-    }
-   ],
-   "out": "계약직",
-   "task": [],
-   "must": [
-    "학력 무관",
-    "Excel 또는 Google Sheets로 테스트 결과를 정리하고 관리할 수 있는 분",
-    "정해진 절차를 꼼꼼하게 따르고, 결과를 정확하게 기록하는 분"
-   ],
-   "nice": [
-    "QA 프로세스를 새로 도입하거나 체계적으로 개선해 본 경험이 있으신 분",
-    "QA 업무에 대한 열정과 책임감을 보유하신 분",
-    "Web 서비스에 대한 이해 및 경험이 있으신 분"
-   ],
-   "source": "greeting:makinarocks",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
    "id": "spherecorp-160440",
    "title": "Quality Assurance Engineer (품질보증 엔지니어)",
    "company": "스피어코퍼레이션",
@@ -6654,130 +6338,6 @@
     "Space X, GE Aviation, Safran 등 항공우주 고객사와의 협업 경험이 있으신 분"
    ],
    "source": "greeting:spherecorp",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
-   "id": "tosscareers-7598918003",
-   "title": "QA Specialist (일반계약직)",
-   "company": "토스뱅크",
-   "url": "https://toss.im/career/job-detail?gh_jid=7598918003",
-   "location": "Seoul",
-   "employment": "계약직",
-   "posted": "2026-01-23",
-   "deadline": "2026-12-27",
-   "career": "1년 이상",
-   "score": 47,
-   "breakdown": [
-    [
-     "직무",
-     26,
-     35
-    ],
-    [
-     "업무·기술",
-     8,
-     45
-    ],
-    [
-     "경력",
-     11,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "QA 직무",
-   "hits": [
-    {
-     "label": "모바일·웹",
-     "points": 4,
-     "line": "모바일 앱 또는 웹 서비스에서 QA 업무를 1년 이상 수행한 경험이 있는 분이 필요해요."
-    },
-    {
-     "label": "테스트 설계",
-     "points": 4,
-     "line": "요구사항을 바탕으로 테스트 계획을 세우고, 테스트 케이스를 직접 설계하고 수행해요."
-    }
-   ],
-   "out": "계약직",
-   "task": [
-    "토스뱅크의 다양한 금융 상품과 서비스가 안정적으로 출시될 수 있도록 QA 업무를 수행해요.",
-    "요구사항을 바탕으로 테스트 계획을 세우고, 테스트 케이스를 직접 설계하고 수행해요.",
-    "발견한 이슈와 테스트 결과를 정리해서 공유하고, 서비스 메이커들과 해결 방향을 함께 논의해요."
-   ],
-   "must": [
-    "모바일 앱 또는 웹 서비스에서 QA 업무를 1년 이상 수행한 경험이 있는 분이 필요해요.",
-    "요구사항을 바탕으로 테스트케이스를 직접 설계하고 수행해본 경험이 필요해요.",
-    "PM, 개발자, 기획자, 디자이너 등 여러 직군과 적극적으로 소통하며 QA 를 진행해본 경험이 있으면 좋아요."
-   ],
-   "nice": [],
-   "source": "greenhouse:tosscareers",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
-   "id": "tosscareers-8200161003",
-   "title": "QA Tester",
-   "company": "토스증권",
-   "url": "https://toss.im/career/job-detail?gh_jid=8200161003",
-   "location": "Seoul",
-   "employment": "계약직",
-   "posted": "2026-11-10",
-   "deadline": "",
-   "career": "경력 조건이 공고에 없음",
-   "score": 47,
-   "breakdown": [
-    [
-     "직무",
-     26,
-     35
-    ],
-    [
-     "업무·기술",
-     9,
-     45
-    ],
-    [
-     "경력",
-     10,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "QA 직무",
-   "hits": [
-    {
-     "label": "CI/CD·배포",
-     "points": 5,
-     "line": "토스증권 서비스의 배포주기에 맞춰 매주 Regression Test를 수행해요."
-    },
-    {
-     "label": "테스트 설계",
-     "points": 4,
-     "line": "QA Manager와 함께 신규 기능의 테스트 케이스를 수행하고, 플랫폼별 환경을 고려해 결함을 찾아 공유해요."
-    }
-   ],
-   "out": "계약직",
-   "task": [
-    "토스증권 서비스의 배포주기에 맞춰 매주 Regression Test를 수행해요.",
-    "QA Manager와 함께 신규 기능의 테스트 케이스를 수행하고, 플랫폼별 환경을 고려해 결함을 찾아 공유해요.",
-    "QA팀에서 사용하는 테스트 기기와 같은 자산을 관리해요."
-   ],
-   "must": [
-    "꼼꼼함이 가장 큰 장점이신 분이 필요해요.",
-    "문서 정리에 강점이 있으신 분이 필요해요.",
-    "반복적인 업무에 거부감이 없는 분이 필요해요."
-   ],
-   "nice": [],
-   "source": "greenhouse:tosscareers",
    "first_seen": "2026-12-24",
    "applied": false
   },
@@ -7010,125 +6570,6 @@
    "applied": false
   },
   {
-   "id": "kongstudios-238961",
-   "title": "[QA실] 게임 QA 담당자 (경력 5년 미만) (계약직)",
-   "company": "콩스튜디오코리아",
-   "url": "https://kongstudios.career.greetinghr.com/ko/o/238961",
-   "location": "서울특별시 서초구 서초대로38길 12",
-   "employment": "계약직",
-   "posted": "2026-09-29",
-   "deadline": "",
-   "career": "1~5년",
-   "score": 44,
-   "breakdown": [
-    [
-     "직무",
-     26,
-     35
-    ],
-    [
-     "업무·기술",
-     16,
-     45
-    ],
-    [
-     "경력",
-     0,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "QA 직무",
-   "hits": [
-    {
-     "label": "테스트 자동화",
-     "points": 12,
-     "line": "테스트 자동화 또는 성능 테스트 경험"
-    },
-    {
-     "label": "테스트 설계",
-     "points": 4,
-     "line": "기획 리뷰 및 Test Case / Check List 작성·수행"
-    }
-   ],
-   "out": "계약직",
-   "task": [
-    "콩스튜디오 코리아 신규 프로젝트 QA",
-    "개발 및 라이브 환경 테스트",
-    "기획 리뷰 및 Test Case / Check List 작성·수행"
-   ],
-   "must": [
-    "게임 QA 경력 5년 미만",
-    "게임 QA 및 소프트웨어 테스트에 대한 기본 이해",
-    "Test Case / Check List 작성 및 테스트 수행 경험"
-   ],
-   "nice": [
-    "게임 QA 실무 경험",
-    "신규 게임 개발 또는 출시 준비 단계 QA 경험",
-    "ISTQB, CSTS 등 테스트 관련 자격증 보유"
-   ],
-   "source": "greeting:kongstudios",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
-   "id": "coupang-8432783",
-   "title": "[쿠팡] 로켓프레시 QA 담당자 (육아휴직 대체 계약직)",
-   "company": "쿠팡",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8432783",
-   "location": "Seoul, South Korea",
-   "employment": "",
-   "posted": "2026-12-02",
-   "deadline": "",
-   "career": "5년 이상",
-   "score": 43,
-   "breakdown": [
-    [
-     "직무",
-     26,
-     35
-    ],
-    [
-     "업무·기술",
-     0,
-     45
-    ],
-    [
-     "경력",
-     15,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "QA 직무",
-   "hits": [],
-   "out": "소프트웨어 QA가 아닌 직무로 보임",
-   "task": [
-    "Fresh Food 품질관리 기준 수립 및 수행",
-    "관련법령 법규 제·개정안 이해 및 담당 업무 반영",
-    "사회적 이슈 (recall 등), 품질 이슈 대응 및 해결 guide 수립"
-   ],
-   "must": [
-    "학사 이상이신 분",
-    "제조사 또는 유통사 품질관리 경력 5년 이상 보유하신 분",
-    "상품 관련 법령을 이해하고 계신 분 (식품위생법, 농산물 위생관리법, 농산물 품질관리법 등)"
-   ],
-   "nice": [
-    "품질관리 관련 프로젝트 업무 경험이 있으신 분 (특히, 과일 등의 농산물 업무 경험)"
-   ],
-   "source": "greenhouse:coupang",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
    "id": "coupang-8492364",
    "title": "[쿠팡] 로켓그로스 상품·카탈로그 품질 개선 프로그램 매니저 (PM)",
    "company": "쿠팡",
@@ -7196,248 +6637,6 @@
     "Python, R 등 데이터 분석 도구를 활용한 통계 분석 및 데이터 기반 문제 해결 경험이 있으신 분"
    ],
    "source": "greenhouse:coupang",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
-   "id": "kakao-P-14540",
-   "title": "커머스 식품 QA 담당자 (신입/경력)",
-   "company": "카카오",
-   "url": "https://careers.kakao.com/jobs/P-14540",
-   "location": "판교",
-   "employment": "계약직",
-   "posted": "2026-08-24",
-   "deadline": "",
-   "career": "경력 조건이 공고에 없음",
-   "score": 43,
-   "breakdown": [
-    [
-     "직무",
-     26,
-     35
-    ],
-    [
-     "업무·기술",
-     5,
-     45
-    ],
-    [
-     "경력",
-     10,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "QA 직무",
-   "hits": [
-    {
-     "label": "QA 프로세스 개선",
-     "points": 5,
-     "line": "식품 품질(QA) 프로세스 운영"
-    }
-   ],
-   "out": "소프트웨어 QA가 아닌 직무로 보임",
-   "task": [
-    "식품 품질(QA) 프로세스 운영",
-    "입점사 제조 환경 안정성 검증, 정기 Audit, 직매입 상품 품질 적정성 평가, 미스터리 쇼핑을 통한 검품 평가 수행",
-    "현장 품질 관리 현황 점검 및 정기 모니터링"
-   ],
-   "must": [
-    "식품 품질관리, 식품위생, 식품안전 관련 기본 지식이 있으신 분",
-    "제조사 또는 유통사에서 식품 QA/QC 업무 경험이 있으신 분"
-   ],
-   "nice": [
-    "식품위생법, 축산물 위생관리법, 농수산물 품질관리법 등 품질 관련 법령에 대한 이해가 있으신 분",
-    "품질 이슈를 현장 정보와 데이터를 기반으로 파악하고 개선안을 도출할 수 있으신 분",
-    "온라인 유통 QA 경력 보유자(식품 분야)"
-   ],
-   "source": "kakao:careers",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
-   "id": "masangsoft-155834",
-   "title": "[부산] 게임운영 및 CS/QA 인원모집(국내 , 글로벌)",
-   "company": "마상소프트",
-   "url": "https://masangsoft.career.greetinghr.com/ko/o/155834",
-   "location": "대한민국 부산광역시 해운대구 센텀서로 30",
-   "employment": "계약직",
-   "posted": "2026-11-30",
-   "deadline": "",
-   "career": "경력 조건이 공고에 없음",
-   "score": 43,
-   "breakdown": [
-    [
-     "직무",
-     26,
-     35
-    ],
-    [
-     "업무·기술",
-     5,
-     45
-    ],
-    [
-     "경력",
-     10,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "QA 직무",
-   "hits": [
-    {
-     "label": "QA 프로세스 개선",
-     "points": 5,
-     "line": "마상소프트 (hereafter, \"the Company\") will collect your personal information required for the employment process using \"Greeting\" as follows:"
-    }
-   ],
-   "out": "계약직",
-   "task": [],
-   "must": [],
-   "nice": [],
-   "source": "greeting:masangsoft",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
-   "id": "skylabs-247311",
-   "title": "품질관리 담당자",
-   "company": "스카이랩스",
-   "url": "https://skylabs.career.greetinghr.com/ko/o/247311",
-   "location": "대한민국 경기도 성남시 분당구 삼평동 판교로 255 58 씨즈타워",
-   "employment": "계약직",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "career": "2년 이상",
-   "score": 43,
-   "breakdown": [
-    [
-     "직무",
-     15,
-     35
-    ],
-    [
-     "업무·기술",
-     15,
-     45
-    ],
-    [
-     "경력",
-     11,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "품질·테스트 관련 직무",
-   "hits": [
-    {
-     "label": "테스트 자동화",
-     "points": 12,
-     "line": "검사용 SW(MES, 자동화 Tool 등) 기획, 도입 또는 셋업 경험"
-    },
-    {
-     "label": "의료·기기 연동",
-     "points": 3,
-     "line": "전자 의료기기 품질 관리 또는 검사 경력 2년 이상"
-    }
-   ],
-   "out": "소프트웨어 QA가 아닌 직무로 보임",
-   "task": [
-    "신제품 검증",
-    "개발 단계의 자재 및 제품에 대한 기본 성능 검증",
-    "이원화, 개선 품 검증"
-   ],
-   "must": [
-    "경력",
-    "전자 의료기기 품질 관리 또는 검사 경력 2년 이상",
-    "학력/전공"
-   ],
-   "nice": [
-    "웨어러블(Wearable) 기기 또는 소형 전자 제품 품질 관리 및 검사 역량",
-    "의료기기 품질경영시스템의 설계 및 공정 관리 흐름의 높은 이해도",
-    "도면 해석 능력 및 프로그램 활용 경험"
-   ],
-   "source": "greeting:skylabs",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
-   "id": "tosscareers-8238422003",
-   "title": "App Testing Assistant (Japan)",
-   "company": "토스증권",
-   "url": "https://toss.im/career/job-detail?gh_jid=8238422003",
-   "location": "Seoul",
-   "employment": "단기계약직",
-   "posted": "2026-12-18",
-   "deadline": "",
-   "career": "경력 조건이 공고에 없음",
-   "score": 40,
-   "breakdown": [
-    [
-     "직무",
-     15,
-     35
-    ],
-    [
-     "업무·기술",
-     13,
-     45
-    ],
-    [
-     "경력",
-     10,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "품질·테스트 관련 직무",
-   "hits": [
-    {
-     "label": "CI/CD·배포",
-     "points": 5,
-     "line": "출시 예정인 기능을 배포 전에 직접 사용해 보며 오류를 찾고, 재현 경로와 함께 정리해 제품팀에 공유해요."
-    },
-    {
-     "label": "모바일·웹",
-     "points": 4,
-     "line": "앱에서 진행하는 실험과 기능의 테스트 케이스를 작성하고 직접 수행해요."
-    },
-    {
-     "label": "테스트 설계",
-     "points": 4,
-     "line": "앱에서 진행하는 실험과 기능의 테스트 케이스를 작성하고 직접 수행해요."
-    }
-   ],
-   "out": "QA 직무가 아닌 것으로 보임",
-   "task": [
-    "앱에서 진행하는 실험과 기능의 테스트 케이스를 작성하고 직접 수행해요.",
-    "출시 예정인 기능을 배포 전에 직접 사용해 보며 오류를 찾고, 재현 경로와 함께 정리해 제품팀에 공유해요.",
-    "배포된 기능을 꾸준히 모니터링하고, 앱에서 생긴 오류를 발견하면 재현 경로와 함께 제품팀에 제보해요."
-   ],
-   "must": [
-    "일본어가 모국어이거나 유창한 분이 필요해요. 일본어로 된 화면과 기능 설명을 정확히 읽고 설명대로 동작하는지 판단해야 해요.",
-    "IT 기업에서 QA를 해 본 경험이 없어도 괜찮아요. 대신 작은 오류도 그냥 넘기지 않는 꼼꼼함이 꼭 필요해요.",
-    "정해진 절차를 한 단계씩 빠짐없이 따라가고, 결과를 있는 그대로 기록할 수 있는 분이 필요해요. 오류를 발견하면 어떤 순서로 사용했을 때 생기는지까지 전달할 수 있어야 해요."
-   ],
-   "nice": [],
-   "source": "greenhouse:tosscareers",
    "first_seen": "2026-12-24",
    "applied": false
   },
@@ -8088,173 +7287,6 @@
     "사용 환경 분석으로 시험 조건을 설계하고 그 근거를 문서화한 경험 보유자"
    ],
    "source": "greeting:lutronic",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
-   "id": "dentium-108727",
-   "title": "[장비품질팀] 수입/완제품 검사",
-   "company": "덴티움",
-   "url": "https://dentium.career.greetinghr.com/ko/o/108727",
-   "location": "대한민국 경기도 수원시 영통구 창룡대로256번길 76",
-   "employment": "계약직",
-   "posted": "",
-   "deadline": "",
-   "career": "경력 조건이 공고에 없음",
-   "score": 32,
-   "breakdown": [
-    [
-     "직무",
-     15,
-     35
-    ],
-    [
-     "업무·기술",
-     5,
-     45
-    ],
-    [
-     "경력",
-     10,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "품질·테스트 관련 직무",
-   "hits": [
-    {
-     "label": "QA 프로세스 개선",
-     "points": 5,
-     "line": "덴티움 (hereafter, \"the Company\") will collect your personal information required for the employment process using \"Greeting\" as follows:"
-    }
-   ],
-   "out": "소프트웨어 QA가 아닌 직무로 보임",
-   "task": [],
-   "must": [],
-   "nice": [],
-   "source": "greeting:dentium",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
-   "id": "naver-30005814",
-   "title": "[네이버웹툰] Localization Specialist – 일본어 번역·식자 품질 연구개발 (계약직)",
-   "company": "NAVER WEBTOON",
-   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005814",
-   "location": "한국",
-   "employment": "계약",
-   "posted": "2026-12-11",
-   "deadline": "2027-01-03",
-   "career": "2년 이상",
-   "score": 32,
-   "breakdown": [
-    [
-     "직무",
-     15,
-     35
-    ],
-    [
-     "업무·기술",
-     4,
-     45
-    ],
-    [
-     "경력",
-     11,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "품질·테스트 관련 직무",
-   "hits": [
-    {
-     "label": "모바일·웹",
-     "points": 4,
-     "line": "일본 만화·웹툰의 식자 관습(세로쓰기, 루비, 효과음 표기, 폰트 등) 이해가 있으신 분"
-    }
-   ],
-   "out": "QA 직무가 아닌 것으로 보임",
-   "task": [
-    "﻿﻿- 일본어의 Localization 품질 기준 정립/개선 및 운영 (스타일 가이드, Glossary 관리 등)",
-    "번역물의 언어 품질 및 식자(Typesetting) 품질 리뷰 및 개선",
-    "유관부서와의 협업을 통한 Localization 운영 효율화"
-   ],
-   "must": [
-    "﻿﻿- 한국어/일본어 원어민 수준의 언어 감각을 보유하신 분",
-    "번역, Localization, 언어 품질 관리 등 관련 분야 실무 경험이 2년 이상 있으신 분",
-    "디테일에 강하고, 반복적인 품질 검증 작업에 대한 인내심과 집중력을 갖추신 분"
-   ],
-   "nice": [
-    "﻿- 만화/웹툰 식자·편집 실무 경험이 있으신 분",
-    "일본 출판·만화 편집 경험 또는 일본어 폰트·조판에 대한 이해가 있으신 분﻿",
-    "﻿- 웹툰/콘텐츠 번역·Localization 실무 경험이 있으신 분 (스타일 가이드 등 언어 자산 설계 경험자 우대)"
-   ],
-   "source": "naver:recruit",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
-   "id": "tosscareers-7912920003",
-   "title": "Global Beta Tester (Foreigner)",
-   "company": "토스",
-   "url": "https://toss.im/career/job-detail?gh_jid=7912920003",
-   "location": "Seoul",
-   "employment": "단기계약직",
-   "posted": "2026-08-20",
-   "deadline": "",
-   "career": "경력 조건이 공고에 없음",
-   "score": 31,
-   "breakdown": [
-    [
-     "직무",
-     15,
-     35
-    ],
-    [
-     "업무·기술",
-     4,
-     45
-    ],
-    [
-     "경력",
-     10,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "품질·테스트 관련 직무",
-   "hits": [
-    {
-     "label": "모바일·웹",
-     "points": 4,
-     "line": "해외 시장의 사용자 관점에서 토스앱을 사용하며, 서비스가 정상적이고 안정적으로 동작하는지 확인해요."
-    }
-   ],
-   "out": "QA 직무가 아닌 것으로 보임",
-   "task": [
-    "Use the Toss app from the perspective of an international user and check that its features and services work properly and reliably",
-    "Identify bugs, errors, and areas for improvement, document the steps to reproduce them, and share your findings with the product team",
-    "Suggest insights and ideas that can help make Toss more appealing and useful to users in global markets"
-   ],
-   "must": [
-    "국내에서 주 25~40시간 근무가 가능한 체류자격을 보유하신 분",
-    "스마트폰 보유 및 금융 관련 모바일 앱 사용에 익숙하신 분",
-    "호주 또는 유럽에서 은행 계좌를 개설하거나 금융 서비스를 직접 이용해본 경험이 있으신 분"
-   ],
-   "nice": [],
-   "source": "greenhouse:tosscareers",
    "first_seen": "2026-12-24",
    "applied": false
   },
