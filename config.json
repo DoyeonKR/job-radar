@@ -1,0 +1,60 @@
+{
+  "years": 8,
+  "timezone": "Asia/Seoul",
+  "title_include": [
+    {"match": "SDET|test automation|automation engineer.*(QA|test)|(QA|테스트) ?자동화", "points": 35, "label": "테스트 자동화 직무"},
+    {"match": "(QA|test|quality).*(platform|infra)|품질 ?플랫폼", "points": 35, "label": "QA 플랫폼 직무"},
+    {"match": "\\bQA\\b.*(lead|리드|engineer|엔지니어|manager|매니저)", "points": 30, "label": "QA 담당 직무"},
+    {"match": "software quality|SW Quality|S/W Quality|소프트웨어 (테스트|품질)|SW ?(검증|테스트)", "points": 28, "label": "소프트웨어 품질 직무"},
+    {"match": "(^|[^A-Za-z])QA([^A-Za-z]|$)|quality assurance|test engineer|테스트 엔지니어", "points": 26, "label": "QA 직무"}
+  ],
+  "title_exclude": "ICQA|상품|카탈로그|catalog|로켓프레시|물류|식품|제조|생산|beta test|assistant|인턴|intern|신입|병역|fulfillment",
+  "skills": [
+    {"label": "테스트 자동화", "points": 12, "match": "자동화|automation|automated"},
+    {"label": "Playwright·Appium", "points": 6, "match": "playwright|appium|selenium|cypress"},
+    {"label": "테스트 도구·플랫폼 개발", "points": 7, "match": "내부 툴|내부 도구|사내 .{0,8}(도구|플랫폼)|테스트 (도구|시스템|플랫폼|인프라)|QA ?(플랫폼|툴)|QAHub|test (platform|infra|tool)"},
+    {"label": "AI 활용", "points": 6, "match": "\\bAI\\b|LLM|생성형"},
+    {"label": "CI/CD·배포", "points": 5, "match": "CI/CD|CI ?/ ?CD|파이프라인|jenkins|배포"},
+    {"label": "API 테스트", "points": 5, "match": "\\bAPI\\b"},
+    {"label": "모바일·웹", "points": 4, "match": "모바일|앱|iOS|android|웹|\\bweb\\b"},
+    {"label": "Python", "points": 3, "match": "python|파이썬"},
+    {"label": "SQL·데이터 확인", "points": 3, "match": "\\bSQL\\b|쿼리|데이터베이스"},
+    {"label": "테스트 설계", "points": 4, "match": "테스트 ?(케이스|전략|설계|시나리오|범위)|test (case|strategy|plan)"},
+    {"label": "QA 프로세스 개선", "points": 5, "match": "프로세스|품질 문화|QA 문화|\\bprocess"},
+    {"label": "의료·기기 연동", "points": 3, "match": "의료|단말기|디바이스|\\bPOS\\b|firmware|펌웨어"}
+  ],
+  "exclude_companies": [],
+  "applied": [],
+  "locations": "seoul|korea|서울|경기|판교|성남|수원|인천|pangyo|gyeonggi",
+  "sources": [
+    {"type": "greenhouse", "id": "tosscareers", "company": "토스"},
+    {"type": "greenhouse", "id": "daangn", "company": "당근"},
+    {"type": "greenhouse", "id": "coupang", "company": "쿠팡"},
+    {"type": "greenhouse", "id": "krafton", "company": "크래프톤"},
+    {"type": "greenhouse", "id": "sendbird", "company": "센드버드"},
+    {"type": "greenhouse", "id": "moloco", "company": "몰로코"},
+    {"type": "greenhouse", "id": "databricks", "company": "데이터브릭스"},
+    {"type": "greenhouse", "id": "datadog", "company": "데이터독"},
+    {"type": "greenhouse", "id": "elastic", "company": "엘라스틱"},
+    {"type": "greenhouse", "id": "mongodb", "company": "몽고DB"},
+    {"type": "greenhouse", "id": "appier", "company": "애피어"},
+    {"type": "greenhouse", "id": "airbnb", "company": "에어비앤비"},
+    {"type": "lever", "id": "matchgroup", "company": "매치그룹"},
+    {"type": "lever", "id": "binance", "company": "바이낸스"},
+    {"type": "ashby", "id": "openai", "company": "OpenAI"},
+    {"type": "ashby", "id": "notion", "company": "노션"},
+    {"type": "greeting", "id": "hr-suprema", "path": "/ko/apply", "company": "슈프리마"},
+    {"type": "greeting", "id": "autocrypt", "path": "/ko/positions", "company": "아우토크립트"},
+    {"type": "greeting", "id": "supercent", "path": "/ko/position", "company": "슈퍼센트"},
+    {"type": "greeting", "id": "mobilinthire", "path": "/ko/recruit", "company": "모빌린트"},
+    {"type": "saramin", "id": "saramin", "company": "사람인", "keywords": ["QA 엔지니어", "테스트 자동화", "SDET"]}
+  ],
+  "manual": [],
+  "excerpt": 3,
+  "links": [
+    {"name": "원티드", "url": "https://www.wanted.co.kr/wdlist/518/676"},
+    {"name": "사람인", "url": "https://www.saramin.co.kr/zf_user/search?searchword=QA+%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4"},
+    {"name": "잡코리아", "url": "https://www.jobkorea.co.kr/Search/?stext=QA%20%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4"},
+    {"name": "점핏", "url": "https://jumpit.saramin.co.kr/search?keyword=QA"}
+  ]
+}
