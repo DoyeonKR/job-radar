@@ -1,21 +1,21 @@
 {
  "started": "2026-12-24",
- "updated": "2026-12-24T20:28+09:00",
+ "updated": "2026-12-28T01:10+09:00",
  "sources": [
   {
    "key": "greenhouse:tosscareers",
    "company": "토스",
    "state": "ok",
    "error": "",
-   "read": 442,
-   "kept": 8
+   "read": 354,
+   "kept": 7
   },
   {
    "key": "greenhouse:daangn",
    "company": "당근",
    "state": "ok",
    "error": "",
-   "read": 42,
+   "read": 38,
    "kept": 2
   },
   {
@@ -31,7 +31,7 @@
    "company": "크래프톤",
    "state": "ok",
    "error": "",
-   "read": 59,
+   "read": 57,
    "kept": 0
   },
   {
@@ -55,7 +55,7 @@
    "company": "데이터브릭스",
    "state": "ok",
    "error": "",
-   "read": 725,
+   "read": 717,
    "kept": 0
   },
   {
@@ -63,7 +63,7 @@
    "company": "데이터독",
    "state": "ok",
    "error": "",
-   "read": 379,
+   "read": 375,
    "kept": 0
   },
   {
@@ -79,7 +79,7 @@
    "company": "몽고DB",
    "state": "ok",
    "error": "",
-   "read": 444,
+   "read": 441,
    "kept": 0
   },
   {
@@ -127,7 +127,7 @@
    "company": "아고다",
    "state": "ok",
    "error": "",
-   "read": 296,
+   "read": 294,
    "kept": 0
   },
   {
@@ -135,7 +135,7 @@
    "company": "Anthropic",
    "state": "ok",
    "error": "",
-   "read": 736,
+   "read": 738,
    "kept": 0
   },
   {
@@ -151,7 +151,7 @@
    "company": "GitLab",
    "state": "ok",
    "error": "",
-   "read": 245,
+   "read": 246,
    "kept": 0
   },
   {
@@ -175,7 +175,7 @@
    "company": "Braze",
    "state": "ok",
    "error": "",
-   "read": 387,
+   "read": 386,
    "kept": 0
   },
   {
@@ -183,7 +183,7 @@
    "company": "Bybit",
    "state": "ok",
    "error": "",
-   "read": 172,
+   "read": 171,
    "kept": 0
   },
   {
@@ -199,7 +199,7 @@
    "company": "Celonis",
    "state": "ok",
    "error": "",
-   "read": 249,
+   "read": 255,
    "kept": 0
   },
   {
@@ -207,7 +207,7 @@
    "company": "Wiz",
    "state": "ok",
    "error": "",
-   "read": 80,
+   "read": 79,
    "kept": 0
   },
   {
@@ -215,7 +215,7 @@
    "company": "IMC",
    "state": "ok",
    "error": "",
-   "read": 140,
+   "read": 141,
    "kept": 0
   },
   {
@@ -223,7 +223,7 @@
    "company": "소니 인터랙티브",
    "state": "ok",
    "error": "",
-   "read": 169,
+   "read": 170,
    "kept": 0
   },
   {
@@ -239,7 +239,7 @@
    "company": "OpenAI",
    "state": "ok",
    "error": "",
-   "read": 885,
+   "read": 878,
    "kept": 0
   },
   {
@@ -263,7 +263,7 @@
    "company": "Airwallex",
    "state": "ok",
    "error": "",
-   "read": 527,
+   "read": 526,
    "kept": 0
   },
   {
@@ -287,7 +287,7 @@
    "company": "Cohere",
    "state": "ok",
    "error": "",
-   "read": 139,
+   "read": 141,
    "kept": 0
   },
   {
@@ -311,7 +311,7 @@
    "company": "ElevenLabs",
    "state": "ok",
    "error": "",
-   "read": 70,
+   "read": 66,
    "kept": 0
   },
   {
@@ -327,7 +327,7 @@
    "company": "Legora",
    "state": "ok",
    "error": "",
-   "read": 320,
+   "read": 325,
    "kept": 0
   },
   {
@@ -383,15 +383,15 @@
    "company": "엑솔라",
    "state": "ok",
    "error": "",
-   "read": 176,
+   "read": 177,
    "kept": 0
   },
   {
    "key": "kakao:careers",
    "company": "카카오",
-   "state": "ok",
-   "error": "",
-   "read": 99,
+   "state": "error",
+   "error": "URLError",
+   "read": 0,
    "kept": 0
   },
   {
@@ -399,7 +399,7 @@
    "company": "네이버",
    "state": "ok",
    "error": "",
-   "read": 34,
+   "read": 30,
    "kept": 0
   },
   {
@@ -1071,7 +1071,7 @@
    "company": "NICE",
    "state": "ok",
    "error": "",
-   "read": 9,
+   "read": 8,
    "kept": 0
   },
   {
@@ -4501,73 +4501,6 @@
     "pytest 등 테스트 도구와 CI/CD를 활용한 회귀 검증 및 테스트 코드 운영 경험"
    ],
    "source": "greenhouse:furiosaai",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
-   "id": "tosscareers-5358408003",
-   "title": "QA Manager",
-   "company": "토스뱅크",
-   "url": "https://toss.im/career/job-detail?gh_jid=5358408003",
-   "location": "Seoul",
-   "employment": "정규직",
-   "posted": "2022-10-20",
-   "deadline": "2026-12-27",
-   "career": "3년 이상",
-   "score": 71,
-   "breakdown": [
-    [
-     "직무",
-     30,
-     35
-    ],
-    [
-     "업무·기술",
-     21,
-     45
-    ],
-    [
-     "경력",
-     15,
-     15
-    ],
-    [
-     "고용 형태",
-     5,
-     5
-    ]
-   ],
-   "role": "QA 담당 직무",
-   "hits": [
-    {
-     "label": "테스트 자동화",
-     "points": 12,
-     "line": "반복적인 업무를 자동화하거나, QA 업무 수행을 위한 도구를 직접 만들고 적용하는 등 더 효율적으로 일할 방법을 고민하고 시도해요."
-    },
-    {
-     "label": "QA 프로세스 개선",
-     "points": 5,
-     "line": "서비스 특성에 맞는 QA 프로세스를 제안하거나, 자동화 및 도구 활용을 통해 업무 방식을 개선해 본 경험이 있으면 좋아요."
-    },
-    {
-     "label": "모바일·웹",
-     "points": 4,
-     "line": "3년 이상의 경력을 보유하고, 자사 서비스 QA를 직접 담당한 경험이 있는 분이면 좋아요. 특히 모바일 서비스의 QA 계획 수립부터 테스트 수행까지 리드해 본 경험을 기대해요."
-    }
-   ],
-   "out": "",
-   "task": [
-    "토스뱅크의 서비스 출시 및 제품 업데이트에 필요한 QA 계획을 수립하고, 실행부터 결과 공유까지 전반적인 과정을 QA Manager로서 주도해요.",
-    "대출 한도, 금리, 상태 변화처럼 조건이 복잡하게 얽힌 금융 상품의 비즈니스 로직을 사용자 시나리오와 예외 케이스 중심으로 검증해요.",
-    "기능 테스트를 넘어 이자 및 금리 계산, 상환 및 입출금 거래 등 금융 서비스의 핵심 로직과 계정계 원장, DB까지 폭넓게 검증해요."
-   ],
-   "must": [
-    "3년 이상의 경력을 보유하고, 자사 서비스 QA를 직접 담당한 경험이 있는 분이면 좋아요. 특히 모바일 서비스의 QA 계획 수립부터 테스트 수행까지 리드해 본 경험을 기대해요.",
-    "결제, 정산, 여신, 커머스처럼 조건 분기가 복잡한 서비스를 검증해 본 경험이 있으면 더 좋아요.",
-    "한 도메인을 2년 이상 맡아 깊이 있는 전문성을 쌓은 경험이 있으면 더 좋아요."
-   ],
-   "nice": [],
-   "source": "greenhouse:tosscareers",
    "first_seen": "2026-12-24",
    "applied": false
   },
