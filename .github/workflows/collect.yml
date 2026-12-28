@@ -1,7 +1,8 @@
 name: 공고 수집
 on:
   schedule:
-    - cron: "17 * * * *" # 1시간마다. 깃허브 사정에 따라 몇 분에서 몇십 분 늦을 수 있다
+    # 깃허브가 예약 실행을 자주 건너뛰어 한 시간에 세 번 시도하고, 50분 안에 수집했으면 바로 끝낸다
+    - cron: "7,27,47 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -30,10 +31,16 @@ jobs:
           path: .cache
           key: radar-${{ github.run_id }}
           restore-keys: radar-
-      - run: python -m collector
+      - id: recent
+        if: github.event_name == 'schedule'
+        run: |
+          if [ -n "$(find .cache/last -mmin -50 2>/dev/null)" ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; fi
+      - if: "!steps.recent.outputs.skip"
+        run: python -m collector && touch .cache/last
         env:
           SARAMIN_ACCESS_KEY: ${{ secrets.SARAMIN_ACCESS_KEY }}
       - name: 결과 저장
+        if: "!steps.recent.outputs.skip"
         run: |
           git add data
           git diff --cached --quiet && exit 0
@@ -42,8 +49,10 @@ jobs:
           git commit -m "공고 갱신"
           git pull --rebase
           git push
-      - uses: actions/upload-pages-artifact@v5
+      - if: "!steps.recent.outputs.skip"
+        uses: actions/upload-pages-artifact@v5
         with:
           path: dist
       - id: page
+        if: "!steps.recent.outputs.skip"
         uses: actions/deploy-pages@v5
