@@ -1,13 +1,13 @@
 {
  "started": "2026-12-24",
- "updated": "2026-12-29T17:29+09:00",
+ "updated": "2026-12-30T01:48+09:00",
  "sources": [
   {
    "key": "greenhouse:tosscareers",
    "company": "토스",
    "state": "ok",
    "error": "",
-   "read": 358,
+   "read": 357,
    "kept": 7
   },
   {
@@ -15,7 +15,7 @@
    "company": "당근",
    "state": "ok",
    "error": "",
-   "read": 39,
+   "read": 40,
    "kept": 2
   },
   {
@@ -23,7 +23,7 @@
    "company": "쿠팡",
    "state": "ok",
    "error": "",
-   "read": 669,
+   "read": 670,
    "kept": 3
   },
   {
@@ -31,7 +31,7 @@
    "company": "크래프톤",
    "state": "ok",
    "error": "",
-   "read": 21,
+   "read": 4,
    "kept": 0
   },
   {
@@ -55,7 +55,7 @@
    "company": "데이터브릭스",
    "state": "ok",
    "error": "",
-   "read": 696,
+   "read": 690,
    "kept": 0
   },
   {
@@ -63,7 +63,7 @@
    "company": "데이터독",
    "state": "ok",
    "error": "",
-   "read": 375,
+   "read": 376,
    "kept": 0
   },
   {
@@ -71,7 +71,7 @@
    "company": "엘라스틱",
    "state": "ok",
    "error": "",
-   "read": 311,
+   "read": 299,
    "kept": 0
   },
   {
@@ -87,7 +87,7 @@
    "company": "애피어",
    "state": "ok",
    "error": "",
-   "read": 50,
+   "read": 51,
    "kept": 0
   },
   {
@@ -127,7 +127,7 @@
    "company": "아고다",
    "state": "ok",
    "error": "",
-   "read": 294,
+   "read": 292,
    "kept": 0
   },
   {
@@ -175,7 +175,7 @@
    "company": "Braze",
    "state": "ok",
    "error": "",
-   "read": 387,
+   "read": 381,
    "kept": 0
   },
   {
@@ -183,7 +183,7 @@
    "company": "Bybit",
    "state": "ok",
    "error": "",
-   "read": 164,
+   "read": 167,
    "kept": 0
   },
   {
@@ -199,7 +199,7 @@
    "company": "Celonis",
    "state": "ok",
    "error": "",
-   "read": 254,
+   "read": 251,
    "kept": 0
   },
   {
@@ -255,7 +255,7 @@
    "company": "포티투닷",
    "state": "ok",
    "error": "",
-   "read": 131,
+   "read": 130,
    "kept": 13
   },
   {
@@ -271,7 +271,7 @@
    "company": "Snowflake",
    "state": "ok",
    "error": "",
-   "read": 392,
+   "read": 393,
    "kept": 0
   },
   {
@@ -303,7 +303,7 @@
    "company": "Mistral AI",
    "state": "ok",
    "error": "",
-   "read": 289,
+   "read": 290,
    "kept": 0
   },
   {
@@ -311,7 +311,7 @@
    "company": "ElevenLabs",
    "state": "ok",
    "error": "",
-   "read": 65,
+   "read": 67,
    "kept": 0
   },
   {
@@ -327,7 +327,7 @@
    "company": "Legora",
    "state": "ok",
    "error": "",
-   "read": 323,
+   "read": 325,
    "kept": 0
   },
   {
@@ -735,7 +735,7 @@
    "company": "사이노슈어루트로닉",
    "state": "ok",
    "error": "",
-   "read": 22,
+   "read": 21,
    "kept": 2
   },
   {
@@ -887,7 +887,7 @@
    "company": "미래엔",
    "state": "ok",
    "error": "",
-   "read": 11,
+   "read": 10,
    "kept": 0
   },
   {
@@ -1079,7 +1079,7 @@
    "company": "GS ITM",
    "state": "ok",
    "error": "",
-   "read": 9,
+   "read": 6,
    "kept": 0
   },
   {
@@ -1159,7 +1159,7 @@
    "company": "커넥트웨이브",
    "state": "ok",
    "error": "",
-   "read": 12,
+   "read": 17,
    "kept": 0
   },
   {
@@ -1516,7 +1516,7 @@
    ],
    "out": "",
    "task": [
-    "스템 분석 및 평가 플랫폼 설계",
+    "시스템 분석 및 평가 플랫폼 설계",
     "시스템 사양, 요구사항, DB 및 인터페이스 정보 수집·분석",
     "시스템 아키텍처 및 제어기 연동 구조 기반 평가 환경 설계"
    ],
@@ -1724,7 +1724,7 @@
   },
   {
    "id": "42dot-4471804f-19ba-41f4-aa06-93571dd53046",
-   "title": "Test Automation Engineer (SDV)",
+   "title": "SDV Test Automation Engineer",
    "company": "포티투닷",
    "url": "https://jobs.ashbyhq.com/42dot/4471804f-19ba-41f4-aa06-93571dd53046",
    "location": "Pangyo (Software Dream Center), South Korea",
@@ -1760,53 +1760,53 @@
     {
      "label": "테스트 자동화",
      "points": 12,
-     "line": "검증 자동화"
+     "line": "평가 자동화 및 효율 개선"
     },
     {
      "label": "AI 활용",
      "points": 6,
-     "line": "LLM 기반 Test Case 생성, 평가 자동화, 로그 분석 및 Report 자동화 경험"
+     "line": "LLM 기반 Test Case 생성, 로그 분석 및 평가 결과 자동화 경험"
     },
     {
      "label": "CI/CD·배포",
      "points": 5,
-     "line": "CI/CD 연동을 통한 자동화 Test Suite 구성 및 실행"
+     "line": "Linux, Git 및 CI/CD 기반 Regression Test 자동화 경험"
     },
     {
      "label": "QA 프로세스 개선",
      "points": 5,
-     "line": "평가 프로세스 개선 및 고도화"
+     "line": "검증 프로세스 개선 및 고도화"
     },
     {
      "label": "모바일·웹",
      "points": 4,
-     "line": "Kiosk, Simulator, HIL 등 벤치 평가 환경을 활용한 시스템 검증 경험이 있으신 분"
+     "line": "Kiosk, Simulator, HIL 등 평가 환경을 활용한 테스트 수행"
     },
     {
      "label": "테스트 설계",
      "points": 4,
-     "line": "검증 설계 및 Test Case 개발"
+     "line": "Test Case 설계 및 개발"
     },
     {
      "label": "Python",
      "points": 3,
-     "line": "Python/C++ 기반 자동화 Test Script 및 평가 로직 개발"
+     "line": "Python 등 프로그래밍 언어를 활용한 테스트 스크립트 개발 또는 업무 자동화 경험"
     }
    ],
    "out": "",
    "task": [
     "검증 계획 수립",
-    "시스템 사양 및 요구사항 기반 평가 요구사항 분석",
-    "POWER, 공조, 편의, 진단, OTA 기능별 검증 범위 및 평가 항목 정의"
+    "시스템 사양 및 요구사항 분석, 평가 항목 및 검증 범위 정의",
+    "POWER, 공조, 편의, 진단, OTA 등 차량 기능별 평가 계획 수립"
    ],
    "must": [
-    "3년 이상의 자동차 SW 개발, 테스트 자동화 또는 시스템 검증 관련 경험이 있으신 분",
-    "차량 시스템 아키텍처 및 제어기 연동 구조에 대한 이해도를 보유하신 분",
-    "POWER, 공조, 편의, 진단, OTA 등 차량 시스템 기능에 대한 개발 또는 검증 경험이 있으신 분"
+    "3년 이상의 자동차 SW 개발, 테스트 또는 시스템 검증 관련 경험",
+    "차량 SW 및 제어기 간 기본적인 연동 구조에 대한 이해",
+    "차량 시스템 기능(POWER, 공조, 편의, 진단, OTA 등) 중 하나 이상의 개발 또는 검증 경험"
    ],
    "nice": [
-    "C/C++/Rust 기반 임베디드 또는 시스템 SW 개발 경험",
-    "요구사항 기반 검증 및 Requirement Traceability 관리 경험",
+    "C/C++/Python 기반 임베디드 SW 또는 테스트 자동화 개발 경험",
+    "시스템 요구사항 기반 Test Scenario 및 Test Case 설계 경험",
     "Test Framework 기반 Test Suite 개발 및 운영 경험"
    ],
    "source": "ashby:42dot",
