@@ -1,13 +1,13 @@
 {
  "started": "2026-12-24",
- "updated": "2026-12-28T01:10+09:00",
+ "updated": "2026-12-29T17:29+09:00",
  "sources": [
   {
    "key": "greenhouse:tosscareers",
    "company": "토스",
    "state": "ok",
    "error": "",
-   "read": 354,
+   "read": 358,
    "kept": 7
   },
   {
@@ -15,7 +15,7 @@
    "company": "당근",
    "state": "ok",
    "error": "",
-   "read": 38,
+   "read": 39,
    "kept": 2
   },
   {
@@ -23,15 +23,15 @@
    "company": "쿠팡",
    "state": "ok",
    "error": "",
-   "read": 667,
-   "kept": 4
+   "read": 669,
+   "kept": 3
   },
   {
    "key": "greenhouse:krafton",
    "company": "크래프톤",
    "state": "ok",
    "error": "",
-   "read": 57,
+   "read": 21,
    "kept": 0
   },
   {
@@ -55,7 +55,7 @@
    "company": "데이터브릭스",
    "state": "ok",
    "error": "",
-   "read": 717,
+   "read": 696,
    "kept": 0
   },
   {
@@ -71,7 +71,7 @@
    "company": "엘라스틱",
    "state": "ok",
    "error": "",
-   "read": 316,
+   "read": 311,
    "kept": 0
   },
   {
@@ -79,7 +79,7 @@
    "company": "몽고DB",
    "state": "ok",
    "error": "",
-   "read": 441,
+   "read": 433,
    "kept": 0
   },
   {
@@ -87,7 +87,7 @@
    "company": "애피어",
    "state": "ok",
    "error": "",
-   "read": 53,
+   "read": 50,
    "kept": 0
   },
   {
@@ -135,7 +135,7 @@
    "company": "Anthropic",
    "state": "ok",
    "error": "",
-   "read": 738,
+   "read": 737,
    "kept": 0
   },
   {
@@ -151,7 +151,7 @@
    "company": "GitLab",
    "state": "ok",
    "error": "",
-   "read": 246,
+   "read": 244,
    "kept": 0
   },
   {
@@ -175,7 +175,7 @@
    "company": "Braze",
    "state": "ok",
    "error": "",
-   "read": 386,
+   "read": 387,
    "kept": 0
   },
   {
@@ -183,7 +183,7 @@
    "company": "Bybit",
    "state": "ok",
    "error": "",
-   "read": 171,
+   "read": 164,
    "kept": 0
   },
   {
@@ -199,7 +199,7 @@
    "company": "Celonis",
    "state": "ok",
    "error": "",
-   "read": 255,
+   "read": 254,
    "kept": 0
   },
   {
@@ -207,7 +207,7 @@
    "company": "Wiz",
    "state": "ok",
    "error": "",
-   "read": 79,
+   "read": 78,
    "kept": 0
   },
   {
@@ -223,7 +223,7 @@
    "company": "소니 인터랙티브",
    "state": "ok",
    "error": "",
-   "read": 170,
+   "read": 169,
    "kept": 0
   },
   {
@@ -239,7 +239,7 @@
    "company": "OpenAI",
    "state": "ok",
    "error": "",
-   "read": 878,
+   "read": 874,
    "kept": 0
   },
   {
@@ -256,14 +256,14 @@
    "state": "ok",
    "error": "",
    "read": 131,
-   "kept": 14
+   "kept": 13
   },
   {
    "key": "ashby:airwallex",
    "company": "Airwallex",
    "state": "ok",
    "error": "",
-   "read": 526,
+   "read": 519,
    "kept": 0
   },
   {
@@ -271,7 +271,7 @@
    "company": "Snowflake",
    "state": "ok",
    "error": "",
-   "read": 398,
+   "read": 392,
    "kept": 0
   },
   {
@@ -311,7 +311,7 @@
    "company": "ElevenLabs",
    "state": "ok",
    "error": "",
-   "read": 66,
+   "read": 65,
    "kept": 0
   },
   {
@@ -327,7 +327,7 @@
    "company": "Legora",
    "state": "ok",
    "error": "",
-   "read": 325,
+   "read": 323,
    "kept": 0
   },
   {
@@ -343,7 +343,7 @@
    "company": "매치그룹",
    "state": "ok",
    "error": "",
-   "read": 65,
+   "read": 64,
    "kept": 0
   },
   {
@@ -359,7 +359,7 @@
    "company": "Crypto.com",
    "state": "ok",
    "error": "",
-   "read": 111,
+   "read": 113,
    "kept": 0
   },
   {
@@ -383,15 +383,15 @@
    "company": "엑솔라",
    "state": "ok",
    "error": "",
-   "read": 177,
+   "read": 176,
    "kept": 0
   },
   {
    "key": "kakao:careers",
    "company": "카카오",
-   "state": "error",
-   "error": "URLError",
-   "read": 0,
+   "state": "ok",
+   "error": "",
+   "read": 100,
    "kept": 0
   },
   {
@@ -399,7 +399,7 @@
    "company": "네이버",
    "state": "ok",
    "error": "",
-   "read": 30,
+   "read": 34,
    "kept": 0
   },
   {
@@ -407,7 +407,7 @@
    "company": "라인",
    "state": "ok",
    "error": "",
-   "read": 24,
+   "read": 26,
    "kept": 1
   },
   {
@@ -415,7 +415,7 @@
    "company": "슈프리마 그룹",
    "state": "ok",
    "error": "",
-   "read": 19,
+   "read": 20,
    "kept": 1
   },
   {
@@ -423,7 +423,7 @@
    "company": "아우토크립트",
    "state": "ok",
    "error": "",
-   "read": 27,
+   "read": 26,
    "kept": 5
   },
   {
@@ -431,7 +431,7 @@
    "company": "슈퍼센트",
    "state": "ok",
    "error": "",
-   "read": 18,
+   "read": 17,
    "kept": 0
   },
   {
@@ -487,7 +487,7 @@
    "company": "넥스트증권",
    "state": "ok",
    "error": "",
-   "read": 20,
+   "read": 15,
    "kept": 0
   },
   {
@@ -495,7 +495,7 @@
    "company": "ESTfamily",
    "state": "ok",
    "error": "",
-   "read": 20,
+   "read": 22,
    "kept": 0
   },
   {
@@ -647,7 +647,7 @@
    "company": "마키나락스",
    "state": "ok",
    "error": "",
-   "read": 31,
+   "read": 30,
    "kept": 1
   },
   {
@@ -655,7 +655,7 @@
    "company": "트래블월렛",
    "state": "ok",
    "error": "",
-   "read": 12,
+   "read": 13,
    "kept": 0
   },
   {
@@ -671,7 +671,7 @@
    "company": "고위드",
    "state": "ok",
    "error": "",
-   "read": 20,
+   "read": 19,
    "kept": 0
   },
   {
@@ -679,7 +679,7 @@
    "company": "씨메스로보틱스",
    "state": "ok",
    "error": "",
-   "read": 21,
+   "read": 10,
    "kept": 0
   },
   {
@@ -711,7 +711,7 @@
    "company": "트위니",
    "state": "ok",
    "error": "",
-   "read": 4,
+   "read": 5,
    "kept": 0
   },
   {
@@ -719,7 +719,7 @@
    "company": "코넥티브",
    "state": "ok",
    "error": "",
-   "read": 7,
+   "read": 6,
    "kept": 0
   },
   {
@@ -743,7 +743,7 @@
    "company": "덴티움",
    "state": "ok",
    "error": "",
-   "read": 78,
+   "read": 79,
    "kept": 3
   },
   {
@@ -775,7 +775,7 @@
    "company": "XCENA",
    "state": "ok",
    "error": "",
-   "read": 33,
+   "read": 32,
    "kept": 4
   },
   {
@@ -807,7 +807,7 @@
    "company": "웅진IT",
    "state": "ok",
    "error": "",
-   "read": 2,
+   "read": 6,
    "kept": 0
   },
   {
@@ -863,7 +863,7 @@
    "company": "아이스크림미디어",
    "state": "ok",
    "error": "",
-   "read": 9,
+   "read": 10,
    "kept": 0
   },
   {
@@ -927,7 +927,7 @@
    "company": "달파",
    "state": "ok",
    "error": "",
-   "read": 15,
+   "read": 16,
    "kept": 0
   },
   {
@@ -959,7 +959,7 @@
    "company": "스피어코퍼레이션",
    "state": "ok",
    "error": "",
-   "read": 8,
+   "read": 9,
    "kept": 2
   },
   {
@@ -967,7 +967,7 @@
    "company": "UMOS ONE",
    "state": "ok",
    "error": "",
-   "read": 37,
+   "read": 38,
    "kept": 1
   },
   {
@@ -1023,7 +1023,7 @@
    "company": "에임드",
    "state": "ok",
    "error": "",
-   "read": 16,
+   "read": 14,
    "kept": 0
   },
   {
@@ -1031,7 +1031,7 @@
    "company": "하이퍼리즘",
    "state": "ok",
    "error": "",
-   "read": 10,
+   "read": 9,
    "kept": 0
   },
   {
@@ -1063,7 +1063,7 @@
    "company": "하이어다이버시티",
    "state": "ok",
    "error": "",
-   "read": 8,
+   "read": 5,
    "kept": 0
   },
   {
@@ -1095,7 +1095,7 @@
    "company": "라이나손해보험",
    "state": "ok",
    "error": "",
-   "read": 18,
+   "read": 15,
    "kept": 1
   },
   {
@@ -1135,7 +1135,7 @@
    "company": "TVING",
    "state": "ok",
    "error": "",
-   "read": 3,
+   "read": 2,
    "kept": 0
   },
   {
@@ -1231,7 +1231,7 @@
    "company": "팀스파르타 튜터",
    "state": "ok",
    "error": "",
-   "read": 7,
+   "read": 6,
    "kept": 0
   },
   {
@@ -1255,7 +1255,7 @@
    "company": "클로봇 X 로아스",
    "state": "ok",
    "error": "",
-   "read": 8,
+   "read": 7,
    "kept": 0
   },
   {
@@ -1271,7 +1271,7 @@
    "company": "플라잎",
    "state": "ok",
    "error": "",
-   "read": 12,
+   "read": 13,
    "kept": 0
   },
   {
@@ -1359,7 +1359,7 @@
    "company": "AK아이에스",
    "state": "ok",
    "error": "",
-   "read": 14,
+   "read": 13,
    "kept": 0
   },
   {
@@ -1367,7 +1367,7 @@
    "company": "잉카인터넷",
    "state": "ok",
    "error": "",
-   "read": 9,
+   "read": 6,
    "kept": 1
   },
   {
@@ -4505,92 +4505,6 @@
    "applied": false
   },
   {
-   "id": "42dot-8ef850f1-6d4e-476f-8e82-deb12b33783f",
-   "title": "Technical Quality Manager",
-   "company": "포티투닷",
-   "url": "https://jobs.ashbyhq.com/42dot/8ef850f1-6d4e-476f-8e82-deb12b33783f",
-   "location": "Pangyo (Software Dream Center), South Korea",
-   "employment": "FullTime",
-   "posted": "2026-09-15",
-   "deadline": "",
-   "career": "5년 이상",
-   "score": 70,
-   "breakdown": [
-    [
-     "직무",
-     15,
-     35
-    ],
-    [
-     "업무·기술",
-     35,
-     45
-    ],
-    [
-     "경력",
-     15,
-     15
-    ],
-    [
-     "고용 형태",
-     5,
-     5
-    ]
-   ],
-   "role": "품질·테스트 관련 직무",
-   "hits": [
-    {
-     "label": "테스트 자동화",
-     "points": 12,
-     "line": "테스트 자동화, CI/CD Quality Gate 및 품질 모니터링 체계를 구축하고 고도화합니다."
-    },
-    {
-     "label": "CI/CD·배포",
-     "points": 5,
-     "line": "테스트 자동화, CI/CD Quality Gate 및 품질 모니터링 체계를 구축하고 고도화합니다."
-    },
-    {
-     "label": "API 테스트",
-     "points": 5,
-     "line": "API, SDK, Client-Server Architecture 및 Software Delivery Process에 대한 이해"
-    },
-    {
-     "label": "QA 프로세스 개선",
-     "points": 5,
-     "line": "테스트 전략, 결함 관리, 품질 프로세스 및 운영 기준을 표준화하고 지속적으로 개선합니다."
-    },
-    {
-     "label": "모바일·웹",
-     "points": 4,
-     "line": "신규 앱 및 주요 업데이트의 품질 결과와 잔여 리스크를 검토하여 출시 적합성을 판단합니다."
-    },
-    {
-     "label": "테스트 설계",
-     "points": 4,
-     "line": "테스트 전략, 결함 관리, 품질 프로세스 및 운영 기준을 표준화하고 지속적으로 개선합니다."
-    }
-   ],
-   "out": "",
-   "task": [
-    "현대자동차의 품질 요구사항을 기반으로 3rd-party App의 품질 기준과 Acceptance Criteria를 정의합니다.",
-    "기능, 안정성, 성능, 호환성 및 사용자 경험을 포함하는 Quality Framework와 Quality Gate를 구축하고 운영합니다.",
-    "신규 앱 및 주요 업데이트의 품질 결과와 잔여 리스크를 검토하여 출시 적합성을 판단합니다."
-   ],
-   "must": [
-    "Software Quality, Quality Engineering, QA 또는 Quality Program Management 분야에서 5년 이상의 경력",
-    "제품 개발 라이프사이클 전반의 품질 기준과 프로세스를 설계하고 운영한 경험",
-    "여러 조직과 협업하여 품질 체계를 구축하거나 품질 수준을 향상시킨 경험"
-   ],
-   "nice": [
-    "Automotive, IVI, Android Automotive OS 또는 차량용 소프트웨어 품질 경험",
-    "App Store, Developer Platform 또는 3rd-party App 품질 인증 체계 운영 경험",
-    "OEM 또는 Enterprise 고객과 품질 기준을 정의하거나 협의한 경험"
-   ],
-   "source": "ashby:42dot",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
    "id": "furiosaai-4008598201",
    "title": "Software QA Engineer - Data Analysis and Test Operation",
    "company": "퓨리오사AI",
@@ -6068,82 +5982,6 @@
     "시스템 리소스 분석 및 성능·안정성 검증 경험"
    ],
    "source": "ashby:42dot",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
-   "id": "coupang-8275940",
-   "title": "[쿠팡] Senior Program Manager (카탈로그 품질 및 데이터 분석)",
-   "company": "쿠팡",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8275940",
-   "location": "Seoul, South Korea",
-   "employment": "",
-   "posted": "2026-10-13",
-   "deadline": "",
-   "career": "8년 이상",
-   "score": 58,
-   "breakdown": [
-    [
-     "직무",
-     15,
-     35
-    ],
-    [
-     "업무·기술",
-     26,
-     45
-    ],
-    [
-     "경력",
-     15,
-     15
-    ],
-    [
-     "고용 형태",
-     2,
-     5
-    ]
-   ],
-   "role": "품질·테스트 관련 직무",
-   "hits": [
-    {
-     "label": "테스트 자동화",
-     "points": 12,
-     "line": "품질 측정, 탐지, 운영 프로세스의 확장을 위해 자동화, 머신러닝, AI 보조 시스템을 활용한 경험이 있으신 분"
-    },
-    {
-     "label": "AI 활용",
-     "points": 6,
-     "line": "품질 측정, 탐지, 운영 프로세스의 확장을 위해 자동화, 머신러닝, AI 보조 시스템을 활용한 경험이 있으신 분"
-    },
-    {
-     "label": "QA 프로세스 개선",
-     "points": 5,
-     "line": "품질 측정, 탐지, 운영 프로세스의 확장을 위해 자동화, 머신러닝, AI 보조 시스템을 활용한 경험이 있으신 분"
-    },
-    {
-     "label": "SQL·데이터 확인",
-     "points": 3,
-     "line": "SQL 및 고급 스프레드시트/데이터 분석 툴 활용 능력을 갖춘 분"
-    }
-   ],
-   "out": "소프트웨어 QA가 아닌 직무로 보임",
-   "task": [
-    "정책 및 거버넌스 표준 정의",
-    "고품질 상품 등록을 보장하기 위한 카탈로그 품질 정책, 가이드라인, 의사결정 체계를 정의하고 발전",
-    "정책 공백과 리스크를 식별하고, 비즈니스 니즈, 법적 요구사항, 고객 경험의 균형을 맞춘 데이터 기반 표준을 제안"
-   ],
-   "must": [
-    "경영학, 경제학, 통계학, 컴퓨터공학, 정보시스템, 공학 또는 관련 분야 학사 학위를 보유하신 분",
-    "이커머스, 마켓플레이스, 테크 기업 또는 기타 대규모 디지털 플랫폼 내 프로그램 관리, 비즈니스 분석, 정책, 제품 운영, 전략 등 관련 분야 경력이 8년 이상이신 분",
-    "문제 정의부터 실행 및 측정에 이르기까지 복잡한 Cross-functional 프로그램을 주도한 경험이 있으신 분"
-   ],
-   "nice": [
-    "이커머스 마켓플레이스 또는 대규모 테크 플랫폼에서 정책, 표준, 거버넌스 프레임워크, 품질 프로그램을 개발한 경험이 있으신 분",
-    "카탈로그, 상품 정보, 마켓플레이스 Integrity, Trust & Safety, 콘텐츠 품질 또는 이와 유사한 영역에서 근무한 경험이 있으신 분",
-    "Audit 방법론, 샘플링 프레임워크, 결함 측정, 품질 보증(QA) 프로그램 설계 경험이 있으신 분"
-   ],
-   "source": "greenhouse:coupang",
    "first_seen": "2026-12-24",
    "applied": false
   },
