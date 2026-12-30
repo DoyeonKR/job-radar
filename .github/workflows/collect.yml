@@ -1,7 +1,8 @@
 name: 공고 수집
 on:
   schedule:
-    # 깃허브가 예약 실행을 자주 건너뛰어 한 시간에 세 번 시도하고, 50분 안에 수집했으면 바로 끝낸다
+    # 평소에는 아래 next 작업이 1시간마다 다음 수집을 부른다. 예약은 그 연결이 끊겼을 때를 위한 것이고,
+    # 50분 안에 수집했으면 바로 끝낸다
     - cron: "7,27,47 * * * *"
   workflow_dispatch:
   push:
@@ -11,15 +12,20 @@ permissions:
   contents: write
   pages: write
   id-token: write
-concurrency: collect
 jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    concurrency: collect
+    outputs:
+      skip: ${{ steps.recent.outputs.skip }}
+      started: ${{ steps.clock.outputs.started }}
     environment:
       name: github-pages
       url: ${{ steps.page.outputs.page_url }}
     steps:
+      - id: clock
+        run: echo "started=$(date +%s)" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
@@ -56,3 +62,27 @@ jobs:
       - id: page
         if: "!steps.recent.outputs.skip"
         uses: actions/deploy-pages@v5
+
+  # hourly 환경의 Wait timer(55분)만큼 기다린 뒤 다음 수집을 부른다. 기다리는 동안 서버는 쓰지 않는다
+  next:
+    needs: collect
+    if: ${{ !cancelled() && needs.collect.outputs.started && !needs.collect.outputs.skip }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: hourly
+    concurrency:
+      group: next
+      cancel-in-progress: true
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          STARTED: ${{ needs.collect.outputs.started }}
+        run: |
+          # Wait timer가 없으면 곧바로 여기에 온다. 쉬지 않고 반복되지 않도록 멈춘다
+          if [ $(( $(date +%s) - STARTED )) -lt 3000 ]; then
+            echo "::warning::hourly 환경의 Wait timer가 55분으로 설정되어 있지 않아 다음 수집을 부르지 않습니다."
+            exit 0
+          fi
+          gh workflow run collect.yml --repo "$GITHUB_REPOSITORY" --ref main
