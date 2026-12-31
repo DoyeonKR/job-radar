@@ -1,13 +1,13 @@
 {
  "started": "2026-12-24",
- "updated": "2026-12-30T01:48+09:00",
+ "updated": "2026-12-31T21:08+09:00",
  "sources": [
   {
    "key": "greenhouse:tosscareers",
    "company": "토스",
    "state": "ok",
    "error": "",
-   "read": 357,
+   "read": 352,
    "kept": 7
   },
   {
@@ -23,7 +23,7 @@
    "company": "쿠팡",
    "state": "ok",
    "error": "",
-   "read": 670,
+   "read": 671,
    "kept": 3
   },
   {
@@ -31,7 +31,7 @@
    "company": "크래프톤",
    "state": "ok",
    "error": "",
-   "read": 4,
+   "read": 2,
    "kept": 0
   },
   {
@@ -55,7 +55,7 @@
    "company": "데이터브릭스",
    "state": "ok",
    "error": "",
-   "read": 690,
+   "read": 684,
    "kept": 0
   },
   {
@@ -63,7 +63,7 @@
    "company": "데이터독",
    "state": "ok",
    "error": "",
-   "read": 376,
+   "read": 373,
    "kept": 0
   },
   {
@@ -71,7 +71,7 @@
    "company": "엘라스틱",
    "state": "ok",
    "error": "",
-   "read": 299,
+   "read": 294,
    "kept": 0
   },
   {
@@ -79,7 +79,7 @@
    "company": "몽고DB",
    "state": "ok",
    "error": "",
-   "read": 433,
+   "read": 430,
    "kept": 0
   },
   {
@@ -87,7 +87,7 @@
    "company": "애피어",
    "state": "ok",
    "error": "",
-   "read": 51,
+   "read": 53,
    "kept": 0
   },
   {
@@ -95,7 +95,7 @@
    "company": "에어비앤비",
    "state": "ok",
    "error": "",
-   "read": 198,
+   "read": 197,
    "kept": 0
   },
   {
@@ -127,7 +127,7 @@
    "company": "아고다",
    "state": "ok",
    "error": "",
-   "read": 292,
+   "read": 284,
    "kept": 0
   },
   {
@@ -135,7 +135,7 @@
    "company": "Anthropic",
    "state": "ok",
    "error": "",
-   "read": 737,
+   "read": 735,
    "kept": 0
   },
   {
@@ -151,7 +151,7 @@
    "company": "GitLab",
    "state": "ok",
    "error": "",
-   "read": 244,
+   "read": 243,
    "kept": 0
   },
   {
@@ -167,7 +167,7 @@
    "company": "Verkada",
    "state": "ok",
    "error": "",
-   "read": 364,
+   "read": 366,
    "kept": 0
   },
   {
@@ -175,7 +175,7 @@
    "company": "Braze",
    "state": "ok",
    "error": "",
-   "read": 381,
+   "read": 379,
    "kept": 0
   },
   {
@@ -183,7 +183,7 @@
    "company": "Bybit",
    "state": "ok",
    "error": "",
-   "read": 167,
+   "read": 168,
    "kept": 0
   },
   {
@@ -199,7 +199,7 @@
    "company": "Celonis",
    "state": "ok",
    "error": "",
-   "read": 251,
+   "read": 238,
    "kept": 0
   },
   {
@@ -207,7 +207,7 @@
    "company": "Wiz",
    "state": "ok",
    "error": "",
-   "read": 78,
+   "read": 80,
    "kept": 0
   },
   {
@@ -223,7 +223,7 @@
    "company": "소니 인터랙티브",
    "state": "ok",
    "error": "",
-   "read": 169,
+   "read": 168,
    "kept": 0
   },
   {
@@ -239,7 +239,7 @@
    "company": "OpenAI",
    "state": "ok",
    "error": "",
-   "read": 874,
+   "read": 875,
    "kept": 0
   },
   {
@@ -255,7 +255,7 @@
    "company": "포티투닷",
    "state": "ok",
    "error": "",
-   "read": 130,
+   "read": 129,
    "kept": 13
   },
   {
@@ -263,7 +263,7 @@
    "company": "Airwallex",
    "state": "ok",
    "error": "",
-   "read": 519,
+   "read": 517,
    "kept": 0
   },
   {
@@ -271,7 +271,7 @@
    "company": "Snowflake",
    "state": "ok",
    "error": "",
-   "read": 393,
+   "read": 390,
    "kept": 0
   },
   {
@@ -279,7 +279,7 @@
    "company": "스픽",
    "state": "ok",
    "error": "",
-   "read": 28,
+   "read": 29,
    "kept": 0
   },
   {
@@ -287,7 +287,7 @@
    "company": "Cohere",
    "state": "ok",
    "error": "",
-   "read": 141,
+   "read": 139,
    "kept": 0
   },
   {
@@ -303,7 +303,7 @@
    "company": "Mistral AI",
    "state": "ok",
    "error": "",
-   "read": 290,
+   "read": 293,
    "kept": 0
   },
   {
@@ -311,7 +311,7 @@
    "company": "ElevenLabs",
    "state": "ok",
    "error": "",
-   "read": 67,
+   "read": 66,
    "kept": 0
   },
   {
@@ -319,7 +319,7 @@
    "company": "Sierra",
    "state": "ok",
    "error": "",
-   "read": 195,
+   "read": 196,
    "kept": 0
   },
   {
@@ -327,7 +327,7 @@
    "company": "Legora",
    "state": "ok",
    "error": "",
-   "read": 325,
+   "read": 323,
    "kept": 0
   },
   {
@@ -343,7 +343,7 @@
    "company": "매치그룹",
    "state": "ok",
    "error": "",
-   "read": 64,
+   "read": 65,
    "kept": 0
   },
   {
@@ -359,7 +359,7 @@
    "company": "Crypto.com",
    "state": "ok",
    "error": "",
-   "read": 113,
+   "read": 114,
    "kept": 0
   },
   {
@@ -391,7 +391,7 @@
    "company": "카카오",
    "state": "ok",
    "error": "",
-   "read": 100,
+   "read": 96,
    "kept": 0
   },
   {
@@ -399,7 +399,7 @@
    "company": "네이버",
    "state": "ok",
    "error": "",
-   "read": 34,
+   "read": 33,
    "kept": 0
   },
   {
@@ -407,7 +407,7 @@
    "company": "라인",
    "state": "ok",
    "error": "",
-   "read": 26,
+   "read": 25,
    "kept": 1
   },
   {
@@ -415,7 +415,7 @@
    "company": "슈프리마 그룹",
    "state": "ok",
    "error": "",
-   "read": 20,
+   "read": 17,
    "kept": 1
   },
   {
@@ -423,7 +423,7 @@
    "company": "아우토크립트",
    "state": "ok",
    "error": "",
-   "read": 26,
+   "read": 27,
    "kept": 5
   },
   {
@@ -455,7 +455,7 @@
    "company": "카카오페이",
    "state": "ok",
    "error": "",
-   "read": 41,
+   "read": 42,
    "kept": 0
   },
   {
@@ -463,7 +463,7 @@
    "company": "FINDA",
    "state": "ok",
    "error": "",
-   "read": 27,
+   "read": 26,
    "kept": 1
   },
   {
@@ -607,8 +607,8 @@
    "company": "콩스튜디오코리아",
    "state": "ok",
    "error": "",
-   "read": 20,
-   "kept": 0
+   "read": 21,
+   "kept": 1
   },
   {
    "key": "greeting:masangsoft",
@@ -639,7 +639,7 @@
    "company": "디노티시아",
    "state": "ok",
    "error": "",
-   "read": 30,
+   "read": 32,
    "kept": 2
   },
   {
@@ -671,7 +671,7 @@
    "company": "고위드",
    "state": "ok",
    "error": "",
-   "read": 19,
+   "read": 21,
    "kept": 0
   },
   {
@@ -679,7 +679,7 @@
    "company": "씨메스로보틱스",
    "state": "ok",
    "error": "",
-   "read": 10,
+   "read": 12,
    "kept": 0
   },
   {
@@ -711,7 +711,7 @@
    "company": "트위니",
    "state": "ok",
    "error": "",
-   "read": 5,
+   "read": 6,
    "kept": 0
   },
   {
@@ -743,7 +743,7 @@
    "company": "덴티움",
    "state": "ok",
    "error": "",
-   "read": 79,
+   "read": 81,
    "kept": 3
   },
   {
@@ -775,7 +775,7 @@
    "company": "XCENA",
    "state": "ok",
    "error": "",
-   "read": 32,
+   "read": 36,
    "kept": 4
   },
   {
@@ -839,7 +839,7 @@
    "company": "오토닉스",
    "state": "ok",
    "error": "",
-   "read": 6,
+   "read": 4,
    "kept": 0
   },
   {
@@ -847,7 +847,7 @@
    "company": "모두의연구소",
    "state": "ok",
    "error": "",
-   "read": 4,
+   "read": 3,
    "kept": 0
   },
   {
@@ -863,7 +863,7 @@
    "company": "아이스크림미디어",
    "state": "ok",
    "error": "",
-   "read": 10,
+   "read": 11,
    "kept": 0
   },
   {
@@ -871,7 +871,7 @@
    "company": "에누마코리아",
    "state": "ok",
    "error": "",
-   "read": 12,
+   "read": 11,
    "kept": 0
   },
   {
@@ -903,7 +903,7 @@
    "company": "일레븐",
    "state": "ok",
    "error": "",
-   "read": 1,
+   "read": 2,
    "kept": 0
   },
   {
@@ -919,7 +919,7 @@
    "company": "로아이 (ROAI)",
    "state": "ok",
    "error": "",
-   "read": 8,
+   "read": 7,
    "kept": 0
   },
   {
@@ -999,7 +999,7 @@
    "company": "Willog",
    "state": "ok",
    "error": "",
-   "read": 9,
+   "read": 10,
    "kept": 1
   },
   {
@@ -1031,7 +1031,7 @@
    "company": "하이퍼리즘",
    "state": "ok",
    "error": "",
-   "read": 9,
+   "read": 8,
    "kept": 0
   },
   {
@@ -1063,7 +1063,7 @@
    "company": "하이어다이버시티",
    "state": "ok",
    "error": "",
-   "read": 5,
+   "read": 3,
    "kept": 0
   },
   {
@@ -1071,7 +1071,7 @@
    "company": "NICE",
    "state": "ok",
    "error": "",
-   "read": 8,
+   "read": 7,
    "kept": 0
   },
   {
@@ -1079,7 +1079,7 @@
    "company": "GS ITM",
    "state": "ok",
    "error": "",
-   "read": 6,
+   "read": 10,
    "kept": 0
   },
   {
@@ -1359,7 +1359,7 @@
    "company": "AK아이에스",
    "state": "ok",
    "error": "",
-   "read": 13,
+   "read": 14,
    "kept": 0
   },
   {
@@ -6049,6 +6049,87 @@
    ],
    "source": "ashby:42dot",
    "first_seen": "2026-12-24",
+   "applied": false
+  },
+  {
+   "id": "kongstudios-250362",
+   "title": "[QA실] 게임 QA 담당자 (경력 3~5년 미만)",
+   "company": "콩스튜디오코리아",
+   "url": "https://kongstudios.career.greetinghr.com/ko/o/250362",
+   "location": "서울특별시 서초구 서초대로38길 12",
+   "employment": "정규직",
+   "posted": "2026-12-31",
+   "deadline": "",
+   "career": "3~5년",
+   "score": 53,
+   "breakdown": [
+    [
+     "직무",
+     26,
+     35
+    ],
+    [
+     "업무·기술",
+     22,
+     45
+    ],
+    [
+     "경력",
+     0,
+     15
+    ],
+    [
+     "고용 형태",
+     5,
+     5
+    ]
+   ],
+   "role": "QA 직무",
+   "hits": [
+    {
+     "label": "AI 활용",
+     "points": 6,
+     "line": "AI 도구 활용하여 테스트 품질 및 업무 효율을 향상시키고, 생성된 결과물의 적절성과 정확성을 검토·평가할 수 있는 분"
+    },
+    {
+     "label": "QA 프로세스 개선",
+     "points": 5,
+     "line": "QA 업무 프로세스의 지속적인 개선 및 유관 부서와의 협업"
+    },
+    {
+     "label": "모바일·웹",
+     "points": 4,
+     "line": "모바일 디바이스 및 다양한 플레이 환경을 고려한 테스트 설계 및 수행"
+    },
+    {
+     "label": "테스트 설계",
+     "points": 4,
+     "line": "기획서 및 요구사항 분석을 기반으로 테스트 계획 수립 및 Test Case, Check List 설계·작성·관리"
+    },
+    {
+     "label": "의료·기기 연동",
+     "points": 3,
+     "line": "모바일 디바이스 및 다양한 플레이 환경을 고려한 테스트 설계 및 수행"
+    }
+   ],
+   "out": "경력 상한이 5년",
+   "task": [
+    "콩스튜디오 코리아 신규 게임 프로젝트의 개발부터 출시 및 라이브 서비스까지 전 단계 QA 업무 수행",
+    "기획서 및 요구사항 분석을 기반으로 테스트 계획 수립 및 Test Case, Check List 설계·작성·관리",
+    "모바일 디바이스 및 다양한 플레이 환경을 고려한 테스트 설계 및 수행"
+   ],
+   "must": [
+    "게임 QA 경력 3~5년이신 분",
+    "소프트웨어 테스트 및 게임 QA에 대한 전문 지식을 갖추고 이를 실무에 적용할 수 있는 분",
+    "기획서 및 요구사항을 분석하고 이를 기반으로 테스트를 설계·수행할 수 있는 분"
+   ],
+   "nice": [
+    "게임 개발 초기 단계 또는 출시 준비 단계에서 QA 업무를 수행한 경험이 있으신 분",
+    "하나 이상의 게임에 대해 깊이 있는 이해와 플레이 경험을 보유하신 분",
+    "가디언 테일즈 플레이 경험이 있으신 분"
+   ],
+   "source": "greeting:kongstudios",
+   "first_seen": "2026-12-31",
    "applied": false
   },
   {
