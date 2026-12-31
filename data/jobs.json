@@ -1,13 +1,13 @@
 {
  "started": "2026-12-24",
- "updated": "2026-12-31T21:08+09:00",
+ "updated": "2027-01-01T05:00+09:00",
  "sources": [
   {
    "key": "greenhouse:tosscareers",
    "company": "토스",
    "state": "ok",
    "error": "",
-   "read": 352,
+   "read": 351,
    "kept": 7
   },
   {
@@ -55,7 +55,7 @@
    "company": "데이터브릭스",
    "state": "ok",
    "error": "",
-   "read": 684,
+   "read": 683,
    "kept": 0
   },
   {
@@ -79,7 +79,7 @@
    "company": "몽고DB",
    "state": "ok",
    "error": "",
-   "read": 430,
+   "read": 431,
    "kept": 0
   },
   {
@@ -151,7 +151,7 @@
    "company": "GitLab",
    "state": "ok",
    "error": "",
-   "read": 243,
+   "read": 242,
    "kept": 0
   },
   {
@@ -183,7 +183,7 @@
    "company": "Bybit",
    "state": "ok",
    "error": "",
-   "read": 168,
+   "read": 170,
    "kept": 0
   },
   {
@@ -391,7 +391,7 @@
    "company": "카카오",
    "state": "ok",
    "error": "",
-   "read": 96,
+   "read": 95,
    "kept": 0
   },
   {
@@ -415,7 +415,7 @@
    "company": "슈프리마 그룹",
    "state": "ok",
    "error": "",
-   "read": 17,
+   "read": 16,
    "kept": 1
   },
   {
@@ -423,8 +423,8 @@
    "company": "아우토크립트",
    "state": "ok",
    "error": "",
-   "read": 27,
-   "kept": 5
+   "read": 13,
+   "kept": 1
   },
   {
    "key": "greeting:supercent",
@@ -679,7 +679,7 @@
    "company": "씨메스로보틱스",
    "state": "ok",
    "error": "",
-   "read": 12,
+   "read": 2,
    "kept": 0
   },
   {
@@ -783,7 +783,7 @@
    "company": "엔키화이트햇",
    "state": "ok",
    "error": "",
-   "read": 26,
+   "read": 22,
    "kept": 2
   },
   {
@@ -948,10 +948,10 @@
   },
   {
    "key": "greeting:deepauto-ai",
-   "company": "DeepAuto.ai",
+   "company": "deepauto-ai",
    "state": "ok",
    "error": "",
-   "read": 8,
+   "read": 0,
    "kept": 0
   },
   {
@@ -967,15 +967,15 @@
    "company": "UMOS ONE",
    "state": "ok",
    "error": "",
-   "read": 38,
+   "read": 37,
    "kept": 1
   },
   {
    "key": "greeting:altiall",
-   "company": "알티올",
+   "company": "altiall",
    "state": "ok",
    "error": "",
-   "read": 3,
+   "read": 0,
    "kept": 0
   },
   {
@@ -1143,7 +1143,7 @@
    "company": "Tibero",
    "state": "ok",
    "error": "",
-   "read": 8,
+   "read": 3,
    "kept": 0
   },
   {
@@ -3995,87 +3995,6 @@
    "applied": false
   },
   {
-   "id": "autocrypt-131385",
-   "title": "소프트웨어 테스트 엔지니어 [경력]",
-   "company": "아우토크립트",
-   "url": "https://autocrypt.career.greetinghr.com/ko/o/131385",
-   "location": "서울특별시 영등포구 여의공원로 115",
-   "employment": "정규직",
-   "posted": "2026-12-08",
-   "deadline": "2026-12-31",
-   "career": "3년 이상",
-   "score": 79,
-   "breakdown": [
-    [
-     "직무",
-     28,
-     35
-    ],
-    [
-     "업무·기술",
-     31,
-     45
-    ],
-    [
-     "경력",
-     15,
-     15
-    ],
-    [
-     "고용 형태",
-     5,
-     5
-    ]
-   ],
-   "role": "소프트웨어 품질 직무",
-   "hits": [
-    {
-     "label": "테스트 자동화",
-     "points": 12,
-     "line": "테스트 자동화 스크립트 작성 및 유지보수(Python, Shell Script)"
-    },
-    {
-     "label": "테스트 도구·플랫폼 개발",
-     "points": 7,
-     "line": "테스트 도구(Coverity Analysis, Vector CAST, gcov 등) 1개 이상 사용 경험"
-    },
-    {
-     "label": "QA 프로세스 개선",
-     "points": 5,
-     "line": "개발·품질팀과의 검증 협업 및 국제 표준 기반 테스트 프로세스 수행 경험"
-    },
-    {
-     "label": "테스트 설계",
-     "points": 4,
-     "line": "고객 요구사항 분석 및 테스트 케이스 설계, 수행, 문서화"
-    },
-    {
-     "label": "Python",
-     "points": 3,
-     "line": "테스트 자동화 스크립트 작성 및 유지보수(Python, Shell Script)"
-    }
-   ],
-   "out": "",
-   "task": [
-    "테스트 환경 구성 및 운용",
-    "고객 요구사항 분석 및 테스트 케이스 설계, 수행, 문서화",
-    "테스트 커버리지 및 품질 메트릭 분석, 결함 리포팅 및 이슈 트래킹"
-   ],
-   "must": [
-    "관련 분야 3년 이상 경력",
-    ".a/.so/.hex 등 소프트웨어 산출물 테스트 경험",
-    "개발·품질팀과의 검증 협업 및 국제 표준 기반 테스트 프로세스 수행 경험"
-   ],
-   "nice": [
-    "전기전자, 컴퓨터, 시스템,소프트웨어 공학 등 관련 전공",
-    "ISTQB 또는 CSTS 등 테스트 관련 자격증 보유",
-    "디버깅 도구(T32 등) 사용을 통한 분석 기반 검증 경험"
-   ],
-   "source": "greeting:autocrypt",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
    "id": "hr-suprema-216726",
    "title": "[슈프리마_BS개발] SW Quality Engineer 모집",
    "company": "슈프리마 그룹",
@@ -5069,77 +4988,6 @@
    "applied": false
   },
   {
-   "id": "autocrypt-238137",
-   "title": "자동차 사이버보안 테스트 툴 필드 엔지니어 [경력]",
-   "company": "아우토크립트",
-   "url": "https://autocrypt.career.greetinghr.com/ko/o/238137",
-   "location": "서울특별시 강남구 삼성동 94-14",
-   "employment": "정규직",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-31",
-   "career": "4년 이상",
-   "score": 54,
-   "breakdown": [
-    [
-     "직무",
-     15,
-     35
-    ],
-    [
-     "업무·기술",
-     19,
-     45
-    ],
-    [
-     "경력",
-     15,
-     15
-    ],
-    [
-     "고용 형태",
-     5,
-     5
-    ]
-   ],
-   "role": "품질·테스트 관련 직무",
-   "hits": [
-    {
-     "label": "테스트 자동화",
-     "points": 12,
-     "line": "Python 또는 Shell Script를 활용한 시험·운영 자동화 경험이 있으신 분"
-    },
-    {
-     "label": "테스트 설계",
-     "points": 4,
-     "line": "고객 요구사항에 따른 테스트케이스 구성 및 커스터마이징 지원"
-    },
-    {
-     "label": "Python",
-     "points": 3,
-     "line": "Python 또는 Shell Script를 활용한 시험·운영 자동화 경험이 있으신 분"
-    }
-   ],
-   "out": "",
-   "task": [
-    "1) 고객 현장 구축 및 운영 지원",
-    "고객 환경에 맞는 CSTP 설치 및 시스템 환경 구성",
-    "제품 점검, 업데이트 및 안정적인 운영을 위한 기술 지원"
-   ],
-   "must": [
-    "기술지원 또는 필드 엔지니어 관련 경력 4년 이상",
-    "Linux 및 Windows 환경에서 시스템 설정과 문제 해결이 가능하신 분",
-    "로그 및 네트워크 패킷 분석을 통해 문제 원인을 파악하고 해결할 수 있는 분"
-   ],
-   "nice": [
-    "자동차 OEM 또는 부품사를 대상으로 현장 기술지원을 수행한 경험이 있으신 분",
-    "차량·ECU 시험 환경 구축 및 CAN, UDS, DoIP 통신에 대한 경험 또는 이해가 있으신 분",
-    "Wireshark, CAN 분석 도구, 차량 진단 도구 활용 경험이 있으신 분"
-   ],
-   "source": "greeting:autocrypt",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
    "id": "kstd-lezhin-246303",
    "title": "QA 담당 (5년 이상)",
    "company": "키다리/레진",
@@ -5193,61 +5041,6 @@
    "applied": false
   },
   {
-   "id": "autocrypt-238154",
-   "title": "자동차 사이버보안 테스트 엔지니어 [병특 전문연 가능]",
-   "company": "아우토크립트",
-   "url": "https://autocrypt.career.greetinghr.com/ko/o/238154",
-   "location": "서울특별시 강남구 삼성동 94-14",
-   "employment": "정규직",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-31",
-   "career": "경력 조건이 공고에 없음",
-   "score": 41,
-   "breakdown": [
-    [
-     "직무",
-     26,
-     35
-    ],
-    [
-     "업무·기술",
-     0,
-     45
-    ],
-    [
-     "경력",
-     10,
-     15
-    ],
-    [
-     "고용 형태",
-     5,
-     5
-    ]
-   ],
-   "role": "QA 직무",
-   "hits": [],
-   "out": "",
-   "task": [
-    "1) 자동차 사이버보안 테스트 수행",
-    "CSTP를 활용한 체크리스트 기반 보안 취약점 점검",
-    "Fuzzer를 활용한 퍼징 테스트 수행"
-   ],
-   "must": [
-    "컴퓨터·전자·자동차·사이버보안 등 관련 분야의 지식 또는 경험을 보유하신 분",
-    "네트워크 프로토콜의 기본 개념을 이해하고 로그 및 패킷 분석이 가능하신 분",
-    "고객 및 유관 부서와 원활하게 소통하고 기술 내용을 문서화할 수 있는 분"
-   ],
-   "nice": [
-    "자동차 OEM, 부품사 등 자동차 산업 관련 프로젝트 또는 업무 경험이 있으신 분",
-    "CAN, DoIP, SOME/IP, Bluetooth, Wi-Fi 등 차량·네트워크 프로토콜에 대한 이해 또는 활용 경험이 있으신 분",
-    "Linux 환경에서 시스템 및 보안 점검을 수행한 경험이 있으신 분"
-   ],
-   "source": "greeting:autocrypt",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
    "id": "mobilinthire-241887",
    "title": "Quality Engineer (Test/Server)",
    "company": "모빌린트",
@@ -5293,61 +5086,6 @@
    "must": [],
    "nice": [],
    "source": "greeting:mobilinthire",
-   "first_seen": "2026-12-24",
-   "applied": false
-  },
-  {
-   "id": "autocrypt-239149",
-   "title": "자동차 사이버보안 기능 검증 엔지니어 [경력]",
-   "company": "아우토크립트",
-   "url": "https://autocrypt.career.greetinghr.com/ko/o/239149",
-   "location": "서울특별시 강남구 삼성동 94-14",
-   "employment": "정규직",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-31",
-   "career": "1년 이상",
-   "score": 31,
-   "breakdown": [
-    [
-     "직무",
-     15,
-     35
-    ],
-    [
-     "업무·기술",
-     0,
-     45
-    ],
-    [
-     "경력",
-     11,
-     15
-    ],
-    [
-     "고용 형태",
-     5,
-     5
-    ]
-   ],
-   "role": "품질·테스트 관련 직무",
-   "hits": [],
-   "out": "",
-   "task": [
-    "차량 제어기에 적용된 사이버보안 기능이 요구사항과 사양에 맞게 구현되었는지 검증합니다.",
-    "자동차 제어기(ECU) 사이버보안 기능 테스트 및 검증",
-    "HSM 기반 차량 보안 메커니즘 검증"
-   ],
-   "must": [
-    "자동차 소프트웨어와 보안 기술을 이해하고, 직접 테스트하며 문제의 원인을 찾아가는 분을 찾습니다.",
-    "관련 경력 1년 이상인 분",
-    "C/C++ 등 기본적인 프로그래밍 역량을 보유한 분"
-   ],
-   "nice": [
-    "HKMC Engineering Specification에 대한 이해 또는 실무 경험이 있는 분",
-    "ES95486-02 / ES95489-02 / ES95489-04",
-    "HSM, Secure Boot, Secure Flash 등 차량 보안 기술에 대한 이해 또는 검증 경험이 있는 분"
-   ],
-   "source": "greeting:autocrypt",
    "first_seen": "2026-12-24",
    "applied": false
   },
