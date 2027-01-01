@@ -1,6 +1,6 @@
 {
  "started": "2026-12-24",
- "updated": "2027-01-01T05:00+09:00",
+ "updated": "2027-01-01T17:34+09:00",
  "sources": [
   {
    "key": "greenhouse:tosscareers",
@@ -23,7 +23,7 @@
    "company": "쿠팡",
    "state": "ok",
    "error": "",
-   "read": 671,
+   "read": 670,
    "kept": 3
   },
   {
@@ -71,7 +71,7 @@
    "company": "엘라스틱",
    "state": "ok",
    "error": "",
-   "read": 294,
+   "read": 293,
    "kept": 0
   },
   {
@@ -79,7 +79,7 @@
    "company": "몽고DB",
    "state": "ok",
    "error": "",
-   "read": 431,
+   "read": 426,
    "kept": 0
   },
   {
@@ -127,7 +127,7 @@
    "company": "아고다",
    "state": "ok",
    "error": "",
-   "read": 284,
+   "read": 285,
    "kept": 0
   },
   {
@@ -135,7 +135,7 @@
    "company": "Anthropic",
    "state": "ok",
    "error": "",
-   "read": 735,
+   "read": 736,
    "kept": 0
   },
   {
@@ -263,7 +263,7 @@
    "company": "Airwallex",
    "state": "ok",
    "error": "",
-   "read": 517,
+   "read": 516,
    "kept": 0
   },
   {
@@ -311,7 +311,7 @@
    "company": "ElevenLabs",
    "state": "ok",
    "error": "",
-   "read": 66,
+   "read": 63,
    "kept": 0
   },
   {
@@ -407,7 +407,7 @@
    "company": "라인",
    "state": "ok",
    "error": "",
-   "read": 25,
+   "read": 24,
    "kept": 1
   },
   {
@@ -663,8 +663,8 @@
    "company": "딥엑스",
    "state": "ok",
    "error": "",
-   "read": 63,
-   "kept": 2
+   "read": 64,
+   "kept": 3
   },
   {
    "key": "greeting:gowid",
@@ -967,7 +967,7 @@
    "company": "UMOS ONE",
    "state": "ok",
    "error": "",
-   "read": 37,
+   "read": 36,
    "kept": 1
   },
   {
@@ -1414,7 +1414,7 @@
    "key": "saramin:api",
    "company": "사람인",
    "state": "error",
-   "error": "SaraminError 2",
+   "error": "URLError",
    "read": 0,
    "kept": 0
   }
@@ -5721,6 +5721,81 @@
    ],
    "source": "ashby:42dot",
    "first_seen": "2026-12-24",
+   "applied": false
+  },
+  {
+   "id": "deepx-250421",
+   "title": "[Production] Test Engineer",
+   "company": "딥엑스",
+   "url": "https://deepx.career.greetinghr.com/ko/o/250421",
+   "location": "대한민국 경기도 성남시 판교역로241번길 20 미래에셋벤처타워 5층",
+   "employment": "정규직",
+   "posted": "2027-01-01",
+   "deadline": "",
+   "career": "10년 이상",
+   "score": 58,
+   "breakdown": [
+    [
+     "직무",
+     26,
+     35
+    ],
+    [
+     "업무·기술",
+     27,
+     45
+    ],
+    [
+     "경력",
+     0,
+     15
+    ],
+    [
+     "고용 형태",
+     5,
+     5
+    ]
+   ],
+   "role": "QA 직무",
+   "hits": [
+    {
+     "label": "테스트 자동화",
+     "points": 12,
+     "line": "Establish reliability testing and automated test systems."
+    },
+    {
+     "label": "AI 활용",
+     "points": 6,
+     "line": "□ Experience in testing NPUs (Neural Processing Units) and AI semiconductors."
+    },
+    {
+     "label": "QA 프로세스 개선",
+     "points": 5,
+     "line": "□ Experience in testing NPUs (Neural Processing Units) and AI semiconductors."
+    },
+    {
+     "label": "테스트 설계",
+     "points": 4,
+     "line": "□ Semiconductor Test Strategy Development and Optimization"
+    }
+   ],
+   "out": "경력 10년 이상 필요",
+   "task": [
+    "□ Semiconductor Test Strategy Development and Optimization",
+    "Develop and optimize test programs using advanced Automatic Test Equipment (ATE), such as Advantest and Teradyne.",
+    "Establish strategies to reduce testing costs and improve product quality."
+   ],
+   "must": [
+    "□ Degree in Electrical Engineering, Semiconductor Engineering, Computer Engineering, or a related field.",
+    "□ Minimum of 10 years of experience in semiconductor test engineering.",
+    "□ Proven experience leading semiconductor high-volume production testing and reliability qualification."
+   ],
+   "nice": [
+    "□ Experience in testing NPUs (Neural Processing Units) and AI semiconductors.",
+    "□ Experience working with global customers and strong communication skills in English or Chinese."
+   ],
+   "source": "greeting:deepx",
+   "first_seen": "2027-01-01",
    "applied": false
   },
   {
